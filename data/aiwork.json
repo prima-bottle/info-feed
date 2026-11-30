@@ -733,5 +733,32 @@
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MemNFNE45VjQybDhUVmQ0NnpSbzBxbTFYdzdMbVhFVnRuTzU1YVdFVTFKRFY0RjFIUU93TGM2azFyc2ZzcWlqLWYtblNDRFJDWGwxRUN3TUZWRkRLNDJNM2xCM200SFJR?oc=5"
    }
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "技巧",
+  "area": "阅读研究",
+  "title": "少数派：用 AI「卡片工作台」盘活旧笔记",
+  "what": "少数派 Matrix 首页推荐文章，主题是把「存起来」的旧笔记变成能「跑起来」的卡片，用 AI 帮你重新组织和调用（材料里只有标题，具体工具和步骤请看原文）。",
+  "use": "阅读研究：先挑一批读书笔记，让 AI 把每条拆成「论点—证据—出处」的卡片，作为论证卡的起点。",
+  "links": []
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "HN 热议：自建的「软件开发工厂」",
+  "what": "一篇讲在自己机器上搭建软件开发流水线的博客（kudmitry.com），在 Hacker News 上得到约200分（材料里只有标题和链接）。",
+  "use": "编程部署：读一下原文的架构，对照你本地服务器，先列出你已经有的部件（代码仓库、模型、定时任务）和缺的部件。",
+  "links": []
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "教育部印发《中小学生人工智能素养框架（2026年版）》",
+  "what": "国家层面给中小学生定义「AI 素养」的文件（材料里只有标题）。",
+  "use": "组织外联：如果做一期中德对比，可以把这份框架和德国各州的 AI 教育指引放在一起，看两国分别强调技能、伦理还是意识形态。",
+  "links": []
  }
 ]
