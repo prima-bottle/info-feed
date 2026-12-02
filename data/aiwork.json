@@ -891,5 +891,88 @@
   "what": "Google DeepMind 介绍 Antigravity 的「科学文献」定制功能，用来从论文中整理数据，并核验稿件中的引用是否真实、准确。",
   "use": "做纪录片脚本时，把引用的文献清单交给这类工具逐条核对出处，先拿一期已发布视频的参考文献试一次。",
   "links": []
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "Datasette：在自己电脑上导入大 CSV、建可查询的数据网页",
+  "what": "Simon Willison 的开源工具 Datasette 新版支持导入大型 CSV，导入后自动变成可筛选、可搜索的网页表格，还能显示多对多关系。他从12月1日起每天发一条教学视频，讲今年的新功能。",
+  "use": "第一步：pip install datasette，把金属业协议、各厂裁员数字整理成 CSV 导入，做成自己的研究数据库，给杜伊斯堡长视频查数。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "让 AI 写的 Python 更可靠：类型检查器 ty 到 1.0",
+  "what": "Astral 的 Python 类型检查器 ty 发布 1.0，官方推荐生产使用；OpenAI 内部已用它覆盖数百万行代码，迁移后检查速度中位数快了24倍。",
+  "use": "vibe coding 时，让 AI 写完脚本后先跑一遍 ty check，把报错贴回给 AI 修，能拦下很多「看起来对、其实错」的代码。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/1/ty/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "欧盟 AI 法水印义务今天生效",
+  "what": "从周三起，AI 服务商必须给生成的图片、视频和文字加隐形标记，并尽量难以去除（Le Monde）。责任在提供模型的公司，不在普通用户。",
+  "use": "你用 AI 做的海报，在发 Instagram 时主动标「KI-generiert」，并在作品说明里写用了什么工具，建立透明的习惯。",
+  "links": [
+   {
+    "source": "Le Monde",
+    "link": "https://www.lemonde.fr/pixels/article/2026/12/02/les-contenus-generes-par-ia-doivent-desormais-etre-marques-d-un-filigrane-dans-l-union-europeenne_6817488_4408996.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "案例",
+  "area": "组织外联",
+  "title": "社区免费 AI 课：全职妈妈和外卖骑手",
+  "what": "南方都市报报道，社区为全职妈妈、外卖骑手开免费 AI 课（只有标题）；同一天中国经济网写杭州小摊主用千问做生意。",
+  "use": "给交流会做一页「AI 入门」讲义：参考这种面向非技术人群的课，挑三个最实用的场景（翻译、写申请、算账），而不是讲模型原理。",
+  "links": [
+   {
+    "source": "南方都市报",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02cjB0VEdFeEhrMnQxMXpnRFM5emYyRURWaXRibkZQeGM4TURuNVB6ZTlYOHRudzM4WGtuWlVfWXNEa05OSTJyZ3p2RFJ3S1RVNFl2cGVqQThNZVh6Qmlod2hrU1ZIUFZMRTU0UE1LbWc1UHc2ZFE?oc=5"
+   },
+   {
+    "source": "中国经济网",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81bkEyd3BqdFdnbEtFWXd0N2hEd0JMZHRTVzhUcDBkMzRiWG1ibGptZVZibmpaaVpxLTM0Y2I4bUxSWmdqeHpzUXpWUnBpVkFQa09NaTF6VkREM1BzMFphQXlGRFNLRmNrZm5XSV9mS1BmcUxBeDdn?oc=5"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "Gemini 4 怎么学会做真实的工程工作",
+  "what": "Latent Space 采访谷歌 DeepMind 的 Melvin Johnson 和 Omar Sanseviero，讲 Gemini 4 如何训练成能做真实软件工程任务的模型，YouTube 有带注释的演示视频。",
+  "use": "看演示时留意他们怎么给模型拆任务、怎么验证结果，把这套「拆小步、每步可检查」的方法用到你自己的小工具上。",
+  "links": []
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "AI 破解密码学：一场虚惊之后",
+  "what": "端传媒「数说科技」复盘此前「AI 可能找到格密码缺陷」的消息，讨论 AI 离破解现代密码学还有多远（只有标题）。",
+  "use": "做 AI 相关视频时，用这个例子讲「爆炸性 AI 新闻要等复核」，正好对应入门课第16课的评估与核查。",
+  "links": [
+   {
+    "source": "端传媒",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fZDJaaWN2YUp0dkxqcngzT3F0ZGhmT2RobF91NnJTek5xXzlBWnl5M0F6TlE0VXVDUzJxdzc5WUtVOUphd3RWRkVqQUFvTDBwMXM0RExyM0pFUURiRnp2QWdDbzUtYTVITTJDNmUweEVxbUFOOTBpb0oxUi1MUGM?oc=5"
+   }
+  ]
  }
 ]
