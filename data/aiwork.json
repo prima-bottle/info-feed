@@ -974,5 +974,32 @@
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fZDJaaWN2YUp0dkxqcngzT3F0ZGhmT2RobF91NnJTek5xXzlBWnl5M0F6TlE0VXVDUzJxdzc5WUtVOUphd3RWRkVqQUFvTDBwMXM0RExyM0pFUURiRnp2QWdDbzUtYTVITTJDNmUweEVxbUFOOTBpb0oxUi1MUGM?oc=5"
    }
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "AI 一口气找出 5000 个 Fritzbox 漏洞，修补却跟不上",
+  "what": "据 FAZ 报道，路由器 Fritzbox 的厂商让 AI 扫描自家软件，找出约5000个可能的漏洞；问题在于修补速度远远跟不上，从柏林的政府机构到微软和银行都一样。HN 上同时有一篇热帖呼吁别再制造「漏洞恐慌」，两篇可以对照着读。",
+  "use": "如果你在家里跑本地服务器或用 Fritzbox，第一步先确认固件开了自动更新；做视频时可以拿它讲「AI 让发现变便宜、但修补仍靠人力」这个劳动问题。",
+  "links": []
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "AI 智能体解出难题，数学家会多余吗？",
+  "what": "Tagesschau 的文章以黎曼猜想相关的进展为引子，问 AI 智能体已经能解最难的数学问题时，数学家的角色会变成什么。条目只有导语，具体论证需要读原文。",
+  "use": "适合放进你的「AI 与劳动」素材库：读原文后做一张论证卡，记下「AI 做证明，人做什么」的几种回答。",
+  "links": []
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "DeepMind 发布 CellGemma：面向癌症疗法研究的 Gemma 系列模型",
+  "what": "Google DeepMind 推出 CellGemma，定位是帮助加速新癌症疗法的发现，属于开放的 Gemma 模型家族，在 HN 上引起讨论。条目只有链接，模型大小和许可细节需要看原页面。",
+  "use": "不必自己跑，但可以看看它的模型卡怎么写用途和限制，作为你以后挑本地模型时「先读模型卡」的练习。",
+  "links": []
  }
 ]
