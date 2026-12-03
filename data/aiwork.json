@@ -1001,5 +1001,103 @@
   "what": "Google DeepMind 推出 CellGemma，定位是帮助加速新癌症疗法的发现，属于开放的 Gemma 模型家族，在 HN 上引起讨论。条目只有链接，模型大小和许可细节需要看原页面。",
   "use": "不必自己跑，但可以看看它的模型卡怎么写用途和限制，作为你以后挑本地模型时「先读模型卡」的练习。",
   "links": []
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "技巧",
+  "area": "阅读研究",
+  "title": "Datasette Charts：让数据自己建议画什么图",
+  "what": "Simon Willison 为 Datasette 做了一个新插件，读取表格后会根据数据的形状（时间、类别、数值）自动推荐合适的图表。适合手里有 CSV 但不知道怎么可视化的人。",
+  "use": "把 IG Metall 各州协议的涨薪、一次性补贴整理成一张 CSV，导进 Datasette 看它推荐的图，挑一张做视频里的数据画面。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "1B 以下的视觉语言模型 VisionPsy2",
+  "what": "Hugging Face 博客介绍 VisionPsy2，目标是在 10 亿参数以下做出能在设备端运行的「看图说话」模型（材料只有标题，具体成绩没写）。这类小模型 8GB 显卡甚至笔记本 CPU 都能跑。",
+  "use": "先在 LM Studio 或 Hugging Face 页面看它有没有量化版本，再拿10张示威现场照片试试能不能自动写出德语图片说明。",
+  "links": [
+   {
+    "source": "Hugging Face 博客",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "技巧",
+  "area": "视频制作",
+  "title": "语音识别排行榜加了「读代码」测试",
+  "what": "Hugging Face 的 Open ASR 排行榜加入 Voice Code Bench，专门测语音转文字模型对代码、术语这类难词的表现。挑转写模型时，不能只看平均错误率，还要看它在你那类内容上的表现。",
+  "use": "给杜伊斯堡长视频挑转写模型前，先录一段满是德语专业词（Tarifvertrag、Öffnungsklausel）的音频，在两三个模型上各跑一遍对比。",
+  "links": [
+   {
+    "source": "Hugging Face 博客",
+    "link": "https://huggingface.co/blog/voice-code-bench"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "技巧",
+  "area": "组织外联",
+  "title": "多语言评测：英语分数说明不了什么",
+  "what": "Hugging Face 介绍 EVA-Bench 增加多语言版本，标题的意思是：模型在英语上的分数不能代表它在其他语言上的水平。",
+  "use": "做中德翻译或德语海报文案时，别只看英文排行榜；用你自己的五段德语和中文样本，给两三个模型盲测一次。",
+  "links": [
+   {
+    "source": "Hugging Face 博客",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "案例",
+  "area": "视频制作",
+  "title": "「飞剑」无人机视频是 AI 假的",
+  "what": "France 24 核查发现，网上疯传的乌克兰测试「飞剑」刀片无人机的视频是 AI 生成的，播放量已有数百万。这类军事视频是 AI 伪造的高发区。",
+  "use": "做时事视频引用网上画面前，加一步核查：反向搜图、找原始发布账号、看物理细节是否合理，并在片尾标注来源。",
+  "links": [
+   {
+    "source": "France 24",
+    "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261202-ukraine-war-viral-flying-sword-bladed-drones-are-ai-fakes"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "自由职业网页开发的终结？",
+  "what": "一位网页开发者写 AI 对自己生意的影响，在 Hacker News 上引发400多条讨论，代表了一批「中间层」技术劳动者的焦虑。",
+  "use": "可以作为「AI 与劳动」视频的一手材料：挑三条评论里不同立场的观点，配上德国 IT 自由职业者的情况做对照。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "德国人用 AI 越来越多，但主要不是为了工作",
+  "what": "DW 报道，一年里德国使用 AI 的人大幅增加，主要用途并不是职业场景。",
+  "use": "在工会或学徒交流会上可以拿这个当开场：问大家平时用 AI 干什么，再引到「工作中谁决定怎么用 AI」。",
+  "links": [
+   {
+    "source": "DW",
+    "link": "https://www.dw.com/de/ki-nutzung-in-deutschland-immer-stärker-verbreitet/a-80116168?maca=de-rss-de-all-1119-rdf"
+   }
+  ]
  }
 ]
