@@ -1099,5 +1099,37 @@
     "link": "https://www.dw.com/de/ki-nutzung-in-deutschland-immer-stärker-verbreitet/a-80116168?maca=de-rss-de-all-1119-rdf"
    }
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "Airwars：拆解一条「AI 杀伤链」",
+  "what": "长期统计空袭平民伤亡的监测组织 Airwars 上线了一个专题网站，题为「AI 杀伤链的解剖」，在 HN 上引起上百条讨论；同一天《经济学人》也在问自主武器能否和战争法共存。目前只有标题，具体内容需要点开看。",
+  "use": "如果你要做 AI 与战争的视频，先读这个网站，把它的流程图当作视频结构：每一环里人和机器各做了什么决定。",
+  "links": []
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "大公司联合喊话：现在就迁移到后量子加密",
+  "what": "OpenAI、Anthropic、苹果、Cloudflare、谷歌、微软、甲骨文等发表联合声明，呼吁各机构尽快向后量子密码过渡（BBC、Latent Space）。对个人来说，最常接触的是 SSH 和 HTTPS。",
+  "use": "在你的本地服务器上先用 ssh -V 看 OpenSSH 版本，较新的版本已默认使用抗量子的混合密钥交换；版本太旧就先升级系统。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "「智能体框架需要自己的 eBPF」",
+  "what": "HN 上讨论热烈的一篇文章，从标题看是在主张：给编程智能体的运行框架加一层类似 Linux eBPF 的底层观察和拦截机制，看清并管住智能体到底执行了什么。材料只有标题。",
+  "use": "你在本地跑编程智能体时，可以先做最简单的一步：让它所有命令都记进一个日志文件，跑完翻一遍看它动了哪些文件。",
+  "links": []
  }
 ]
