@@ -42,6 +42,21 @@ chrome.alarms.onAlarm.addListener(async (a) => {
   }
 });
 
+// 一键播放：已经开着播放器就切过去并暂停/继续，没开就新开一个并自动接着播
+async function openOrTogglePlayer() {
+  const url = chrome.runtime.getURL('player.html');
+  const ctxs = await chrome.runtime.getContexts({ contextTypes: ['TAB'] });
+  const c = ctxs.find(x => x.documentUrl && x.documentUrl.startsWith(url));
+  if (c) {
+    await chrome.tabs.update(c.tabId, { active: true });
+    await chrome.windows.update(c.windowId, { focused: true });
+    chrome.tabs.sendMessage(c.tabId, { type: 'toggle' }).catch(() => {});
+  } else {
+    await chrome.tabs.create({ url: url + '?auto=1' });
+  }
+}
+chrome.commands.onCommand.addListener(c => { if (c === 'open-player') openOrTogglePlayer(); });
+
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   (async () => {
     if (msg.type === 'hello' || msg.type === 'status') {

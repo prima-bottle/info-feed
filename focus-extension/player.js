@@ -24,8 +24,37 @@ const saveWatch = () => chrome.storage.local.set({ seriesWatch: watch });
 let root = null, seasons = [];   // seasons: [{name, eps:[{key,name,label,file,subs:[]}]}]
 let cur = null, subTrack = null;
 
+/* ---------- 一键播放 ----------
+   带 ?auto=1 打开（桌面快捷方式 / Ctrl+Shift+9）时：
+   已经有别的播放器标签页 → 切过去暂停/继续，自己关掉；否则直接接着上次那一集播放 */
+const AUTO = new URLSearchParams(location.search).get('auto') === '1';
+chrome.runtime.onMessage.addListener(m => {
+  if (m.type !== 'toggle') return;
+  if (!$('#stage').hidden) { V.paused ? V.play() : V.pause(); }
+  else { const nu = nextUp(); if (nu) play(nu.ep); }
+});
+async function handOff() {
+  if (!AUTO) return false;
+  const me = await chrome.tabs.getCurrent();
+  const url = chrome.runtime.getURL('player.html');
+  const ctxs = await chrome.runtime.getContexts({ contextTypes: ['TAB'] });
+  const other = ctxs.find(x => x.tabId !== me.id && x.documentUrl && x.documentUrl.startsWith(url));
+  if (!other) return false;
+  await chrome.tabs.update(other.tabId, { active: true });
+  await chrome.windows.update(other.windowId, { focused: true });
+  await chrome.tabs.sendMessage(other.tabId, { type: 'toggle' }).catch(() => {});
+  chrome.tabs.remove(me.id);
+  return true;
+}
+function autoStart() {
+  if (!AUTO) return;
+  history.replaceState(null, '', location.pathname);
+  const nu = nextUp(); if (nu) play(nu.ep);
+}
+
 /* ---------- 启动 ---------- */
 (async () => {
+  if (await handOff()) return;
   const s = await chrome.storage.local.get({ seriesProg: {}, seriesWatch: {} });
   prog = s.seriesProg; watch = s.seriesWatch;
   renderToday();
@@ -33,9 +62,9 @@ let cur = null, subTrack = null;
   root = await idb.get('root');
   if (!root) { gate('第一次用：选一下放德语剧的文件夹（桌面上的「剧集研究」）。以后会记住。', '选择剧集文件夹', pick); return; }
   const perm = await root.queryPermission({ mode: 'read' });
-  if (perm === 'granted') await load();
-  else gate('浏览器要你点一下，才能继续读「' + root.name + '」。', '打开剧集文件夹', async () => {
-    if (await root.requestPermission({ mode: 'read' }) === 'granted') await load();
+  if (perm === 'granted') { await load(); autoStart(); }
+  else gate('浏览器要你点一下，才能继续读「' + root.name + '」。', AUTO ? '▶ 继续看' : '打开剧集文件夹', async () => {
+    if (await root.requestPermission({ mode: 'read' }) === 'granted') { await load(); autoStart(); }
   }, '弹窗里选「每次访问时都允许」，以后就不用再点了。');
 })();
 

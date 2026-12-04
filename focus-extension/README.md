@@ -45,6 +45,14 @@ https://prima-bottle.github.io/info-feed/focus/
 - 快捷键：空格 播放/暂停，← / → 后退/前进 5 秒，S 字幕开关，Esc 回到剧集列表。
 - 扩展图标弹窗里也有「▶ 看一集德语剧」。
 
+## 一键播放（吃饭时用）
+
+不用挑、不用找：一下就从上次停下的那一集接着放。
+
+- **桌面快捷方式**：把 `focus-extension/desktop/德语剧.cmd` 复制到桌面，双击即可。播放器已经开着时，双击就是暂停/继续。默认用 Chrome，电脑上没有 Chrome 就用 Edge。
+- **快捷键 Ctrl+Shift+9**：浏览器开着时，在哪个程序里都能按，效果和双击一样。想改键：打开 `chrome://extensions/shortcuts`（Edge 是 `edge://extensions/shortcuts`）。
+- 第一次授权文件夹时，弹窗里选「每次访问时都允许」，之后一键就能直接播；没选的话会先停在「▶ 继续看」按钮，点一下就开始。
+
 ## 加白名单 UP 主
 
 `whitelist.json` 的格式：
