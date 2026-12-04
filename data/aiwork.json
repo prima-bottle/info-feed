@@ -1212,5 +1212,33 @@
     "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "生成式 AI 之后的「知识债务」",
+  "what": "Noema 的一篇长文在 HN 上引起讨论（185分、160条评论），标题提出：我们用 AI 得到能用但不理解的答案，就像欠下「知识债务」。材料里只有标题和讨论数据，具体论证需要读原文。",
+  "use": "阅读研究：读完把作者的核心论点做成一张论证卡，再想想自己用 AI 写代码、翻译时哪里在「欠债」。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "OpenAI 融资困难：「泡沫开始漏气」",
+  "what": "Futurism 报道称 OpenAI 融资遇到困难，HN 上有近200条讨论。只有标题和摘要，细节需要看原文。",
+  "use": "编程部署：别把工作流押在单一闭源服务上，第一步把常用提示词和脚本整理成可以切换到本地模型的形式。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+   }
+  ]
  }
 ]
