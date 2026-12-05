@@ -1004,7 +1004,7 @@ async function epubSections(E){
     if(body)walk(body,out,null);
     for(const a of out.querySelectorAll('a[data-href]'))a.className=/^\s*\[?\d{1,4}[a-z]?\]?\s*$/.test(a.textContent)?'fn':'xl';
     for(const el of out.querySelectorAll('[data-i]')){const pp=paras[+el.dataset.i];pp.t=pp.t.replace(/\s+/g,' ').trim();
-      if(!pp.h&&pp.t.length>1&&pp.t.length<90&&!/[.,;:!?…“”"»«)\]–-]$/.test(pp.t)&&/[A-Za-zÄÖÜ\u4e00-\u9fff]/.test(pp.t)&&!el.closest('td,li')){pp.h=true;if(el.tagName==='P')el.classList.add('h')}}
+      if(!pp.h&&pp.t.length>1&&pp.t.length<(/[\u4e00-\u9fff]/.test(pp.t)?30:90)&&!/[.,;:!?…“”"»«)\]–\-。！？；：，、）】》」』—～·]$/.test(pp.t)&&/[A-Za-zÄÖÜ\u4e00-\u9fff]/.test(pp.t)&&!el.closest('td,li')){pp.h=true;if(el.tagName==='P')el.classList.add('h')}}
     for(const pp of paras){if(!pp.t)continue;const key=String(pp.pg);if(!byPage.has(key))byPage.set(key,[]);byPage.get(key).push(pp.t)}
     secs.push({href,html:out.innerHTML,paras,startPg,len:(out.textContent||'').length})}
   const paged=numeric&&maxPg>0;
