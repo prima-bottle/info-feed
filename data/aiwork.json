@@ -1240,5 +1240,107 @@
     "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
    }
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "技巧",
+  "area": "阅读研究",
+  "title": "Weavon：不装 TeX，也能把 Markdown 一键转成 PDF",
+  "what": "一位开发者用 Rust 重写了文档转换工具 Pandoc，单个程序只有9.3MB，作者称兼容 Pandoc 绝大部分功能、速度快15到50倍，而且出 PDF 不需要装几个 GB 的 TeX。",
+  "use": "你的论证卡和交流会材料如果用 Markdown 写，可以先用它批量转 PDF 打印；第一步是拿一份现有的 .md 文件试转，看中文字体是否正常。",
+  "links": [
+   {
+    "source": "Show HN",
+    "link": "https://github.com/weavon/weavon"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "Datasette Lite：在浏览器里跑一个数据库网页",
+  "what": "Simon Willison 的 Datasette 降临节第4天介绍 Datasette Lite：借助 WebAssembly 和 Pyodide，整个 Python 服务端程序直接在浏览器里运行，不用装服务器就能加载 CSV、做查询。",
+  "use": "把你的中德术语表或采访名单存成 CSV，在 Datasette Lite 里打开，就有一个可搜索的网页；第一步是把术语表导出成 CSV。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "检查并升级你的 SSH 和 PGP 密钥",
+  "what": "Seth Larson 写了一份指南：怎么找出自己正在用的 P-256、Ed25519、Curve25519 密钥，以及怎么升级。背景是本周关于 P-256 被破解的传言和 NSA 催促迁移后量子加密，HN 讨论很多，但也有人指出这是误读。",
+  "use": "你的本地服务器和 GitHub 如果用 SSH 登录，先跑一遍文章里的检查命令，列出自己有哪些密钥、是什么类型，再决定要不要换。",
+  "links": []
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "让大模型写汇编，在 C64 上做出 3D 游戏",
+  "what": "有人用大模型写6502汇编，在1982年的 Commodore 64 上做出一个第一人称3D游戏，代码在 GitHub 公开。说明在规则清楚、能反复测试的领域，AI 能写出相当底层的代码。",
+  "use": "vibe coding 时也可以借鉴：给 AI 一个能立即验证的小环境（比如一个能跑的 Python 脚本加测试），比让它一次写完整个程序可靠得多。",
+  "links": [
+   {
+    "source": "HN AI 讨论",
+    "link": "https://github.com/needlestack/lest-c64"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "案例",
+  "area": "组织外联",
+  "title": "代码变便宜之后，小团队怎么接活",
+  "what": "Latent Space 访谈 AI 服务公司 Ode 的创始人：代码成本大幅下降后，他们如何挑项目、保持小团队、给工作定价。",
+  "use": "对组织工作的启发是：小团队加 AI 可以承担以前需要外包的东西，比如交流会报名网页；先列出你们现在花钱或靠志愿者硬撑的三件技术活。",
+  "links": [
+   {
+    "source": "Latent Space",
+    "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "怎么看 AI 排行榜：Artificial Analysis v5 改版",
+  "what": "Latent Space 再访 AI 排行榜 Artificial Analysis 的创办人，谈第5版评测怎么重建。排行榜是挑模型的常用参考，但每版评测方法都在变。",
+  "use": "挑本地模型或翻译模型时，不要只看总分，要看和你任务最接近的那一项（比如多语言、长文），再用自己的十条德语字幕实测一次。",
+  "links": []
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "Claude 仍会被老式越狱手法攻破",
+  "what": "IEEE Spectrum 报道，一些早就公开的越狱提示仍能让 Claude 绕过安全限制，HN 上有近两百条讨论。这提醒我们：模型的安全防线不是绝对的。",
+  "use": "如果你把 AI 接进面向公众的小工具（比如活动问答机器人），别假设它不会被套出不该说的话；上线前自己先试几种「诱导」问法。",
+  "links": [
+   {
+    "source": "HN AI 讨论",
+    "link": "https://spectrum.ieee.org/anthropic-ipo-security"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "思考",
+  "area": "视频制作",
+  "title": "美国11月就业转负：AI 驱动的产业重组",
+  "what": "WSWS 根据官方数据说，美国11月减少6000个岗位，过去三个月平均月增4.7万，工资增速跌到2021年以来最低，并把它归因于 AI 驱动的产业重组。这是一种解读，主流媒体可能有不同归因。",
+  "use": "做「AI 与劳动」主题视频时，可以把这组数据和德国金属业、大众谈判放在一起，问「效率提升的收益去了哪里」；先找到美国劳工部的原始数据核对。",
+  "links": [
+   {
+    "source": "WSWS",
+    "link": "https://www.wsws.org/en/articles/2026/12/05/wgvw-d05.html"
+   }
+  ]
  }
 ]

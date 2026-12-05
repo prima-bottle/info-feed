@@ -1,55 +1,5 @@
 [
  {
-  "date": "2026-11-20",
-  "work": "墨卡托1569年世界地图（Nova et Aucta Orbis Terrae Descriptio）",
-  "creator": "杰拉杜斯·墨卡托（Gerardus Mercator）"
- },
- {
-  "date": "2026-11-20",
-  "work": "《三才图会》",
-  "creator": "王圻、王思义"
- },
- {
-  "date": "2026-11-20",
-  "work": "马绍尔群岛航海杆图（Marshall Islands stick chart）",
-  "creator": "马绍尔群岛航海者"
- },
- {
-  "date": "2026-11-20",
-  "work": "卢卡萨记忆板（Lukasa）",
-  "creator": "刚果卢巴人（Luba）的记忆专家"
- },
- {
-  "date": "2026-11-20",
-  "work": "基林曲线（Keeling Curve）",
-  "creator": "查尔斯·大卫·基林（Charles David Keeling）"
- },
- {
-  "date": "2026-11-20",
-  "work": "美国农业部食物金字塔（USDA Food Guide Pyramid）",
-  "creator": "美国农业部（USDA）"
- },
- {
-  "date": "2026-11-20",
-  "work": "《新字母》（New Alphabet）",
-  "creator": "维姆·克劳威尔（Wim Crouwel）"
- },
- {
-  "date": "2026-11-20",
-  "work": "甜甜圈经济模型（Doughnut）",
-  "creator": "凯特·拉沃斯（Kate Raworth）"
- },
- {
-  "date": "2026-11-20",
-  "work": "《美国人的一天》（A Day in the Life of Americans）",
-  "creator": "内森·尤（Nathan Yau，FlowingData）"
- },
- {
-  "date": "2026-11-20",
-  "work": "警察暴力地图（Mapping Police Violence）",
-  "creator": "萨缪尔·辛扬圭（Samuel Sinyangwe）等"
- },
- {
   "date": "2026-11-21",
   "work": "《迎击工业财务计划的算术：2+2加上工人的热情=5》（Арифметика встречного промфинплана: 2+2 плюс энтузиазм рабочих = 5）",
   "creator": "雅科夫·古米纳（Yakov Guminer）"
@@ -1498,5 +1448,55 @@
   "date": "2026-12-04",
   "work": "《一切权力归于一切人民》（All Power to All People）",
   "creator": "汉克·威利斯·托马斯（Hank Willis Thomas）"
+ },
+ {
+  "date": "2026-12-05",
+  "work": "《你志愿参军了吗？》（Ты записался добровольцем?）",
+  "creator": "德米特里·莫尔（Dmitri Moor）"
+ },
+ {
+  "date": "2026-12-05",
+  "work": "《万岁，黄油吃完了！》（Hurrah, die Butter ist alle!）",
+  "creator": "约翰·哈特菲尔德（John Heartfield）"
+ },
+ {
+  "date": "2026-12-05",
+  "work": "《工厂 大学 联合》（Usines Universités Union）",
+  "creator": "人民工坊（Atelier Populaire）"
+ },
+ {
+  "date": "2026-12-05",
+  "work": "《游击队基督》（Cristo Guerrillero）",
+  "creator": "阿尔弗雷多·罗斯特加德（Alfredo Rostgaard）"
+ },
+ {
+  "date": "2026-12-05",
+  "work": "《保卫和平》",
+  "creator": "邓澍"
+ },
+ {
+  "date": "2026-12-05",
+  "work": "《黑人力量 / 白人力量》（Black Power / White Power）",
+  "creator": "托米·温格尔（Tomi Ungerer）"
+ },
+ {
+  "date": "2026-12-05",
+  "work": "《这是纳粹的暴行》（This Is Nazi Brutality）",
+  "creator": "本·沙恩（Ben Shahn）"
+ },
+ {
+  "date": "2026-12-05",
+  "work": "《无题（你的身体是战场）》（Untitled (Your Body Is a Battleground)）",
+  "creator": "芭芭拉·克鲁格（Barbara Kruger）"
+ },
+ {
+  "date": "2026-12-05",
+  "work": "「难民欢迎」奔跑一家人标志（Refugees Welcome）",
+  "creator": "源自约翰·胡德（John Hood）1990年为加州交通局画的移民警示牌，后由欧洲反种族主义团体改造（集体）"
+ },
+ {
+  "date": "2026-12-05",
+  "work": "乌克兰邮票《俄罗斯军舰，去你的》（Русский военный корабль, иди...!）",
+  "creator": "鲍里斯·格罗（Boris Groh），乌克兰邮政发行"
  }
 ]
