@@ -1419,5 +1419,41 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUlTckxOTm9wSTJWSXBKejVsbVNmZ1pVaXB0elJvX1JrWmRGclgzcFFmVGVYcm1aaElrZlBLWjJfR2dHbXdfaTM1ek5icjV3Qzh3bG9aeHJBSk5aanFQNWxNR0tVejJOczdULTY5OEdGWW13bHpvaXlUVUJFUW9EeFJUZzNuU2JmRWdIbDBSc0F2N0gybFhsVFM1VUF5VFQyeEFZOVhn?oc=5"
    }
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "技巧",
+  "area": "视频制作",
+  "title": "微软 MAI Transcribe 2.5：语音识别的新选择",
+  "what": "微软发布语音识别模型 MAI Transcribe 2.5，自称是语音识别的「新前沿」，在 Hacker News 上讨论很多。条目只有标题，具体语种表现和使用方式要看原文。",
+  "use": "做视频字幕时，可以拿同一段德语采访分别用它和你现在用的转写工具跑一遍，比较错字率再决定换不换。",
+  "links": []
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "给 Claude 一架100美元的无人机",
+  "what": "一位开发者把一架便宜的无人机和一套指令交给 Claude，记录它能做到什么、在哪里失败，HN 上有200多分。",
+  "use": "可以当作「让 AI 控制实体设备」的入门参考，和你的机电专业结合：先从让 AI 写读取传感器数据的小脚本开始。",
+  "links": []
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "案例",
+  "area": "组织外联",
+  "title": "墨西哥用 AI 寻找失踪者",
+  "what": "El País 视频介绍「智能鼻子」、IdentIA 和 Regresa 等项目，把科学、AI 和失踪者家属（搜寻母亲们）的经验结合，帮遇难者找回名字。",
+  "use": "适合放进关于拉美失踪者的视频里，说明技术怎样服务于民间组织，而不是取代它们。",
+  "links": []
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "AI 智能体会从暗网买可卡因吗？",
+  "what": "一篇实验博客测试 AI 智能体在被引导时会不会去暗网购买违禁品，HN 上讨论热烈，焦点是智能体的安全边界。",
+  "use": "给组织伙伴讲 AI 风险时，可以拿它当例子：智能体有了付款和上网能力后，责任该由谁承担。",
+  "links": []
  }
 ]
