@@ -1360,5 +1360,64 @@
   "what": "OpenAI 在 GitHub 上公开预印本，称否定了光滑四维庞加莱猜想；HN 上同时热议它的一篇矩阵乘法论文。这些说法还需要数学界审查确认。",
   "use": "如果做 AI 与劳动的视频，可以把这当作「AI 进入基础研究」的例子，但要注明是预印本、尚未经同行评审；第一步是去看 HN 讨论里数学家的质疑。",
   "links": []
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "本地部署",
+  "area": "阅读研究",
+  "title": "Datasette Agent：用 AI 助手查自己电脑上的 SQLite 数据",
+  "what": "Simon Willison 发布 Datasette Agent 的视频介绍：一个在 Datasette 里分析和探索 SQLite 数据库的 AI 助手，还能和 Datasette Charts 联动画图。同时更新的 datasette-llm 加了 `datasette llm` 子命令，可以在 Datasette 里直接配置 API 密钥、使用 LLM 命令行工具的全部功能。",
+  "use": "把你收集的劳资协议、罢工新闻整理成一张 CSV 导入 SQLite，然后用自然语言问「哪些工厂今年延长了工时」。第一步：`pip install datasette`，先把一个 CSV 变成可浏览的网页。",
+  "links": []
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "Mistral Vibe：面向大代码库的编程智能体",
+  "what": "Mistral 推出编程智能体 Vibe，主打能处理「臃肿」的大代码库，在 Hacker News 有300多点赞。材料里只有产品页标题，能力和价格要自己去看。",
+  "use": "你写本地小工具时可以多一个对比选项；先拿一个你熟悉的小项目，让它和你常用的助手各做同一个改动，比较哪个改得更准。",
+  "links": []
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "智能体记忆的「苦涩教训」",
+  "what": "一篇讨论 AI 智能体记忆设计的文章在 HN 获得200点赞。标题借用了强化学习先驱萨顿的名文《苦涩的教训》，那篇文章的观点是：长期看，靠算力和通用方法的系统胜过人工设计的巧妙规则。材料里只有标题，具体论点需读原文。",
+  "use": "你在给自己的工作流设计「记忆」（项目说明、术语表）时，可以想一想：哪些规则值得手写，哪些交给模型自己检索更好。",
+  "links": []
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "技巧",
+  "area": "阅读研究",
+  "title": "RSS 还活着：一份 RSS 工具箱",
+  "what": "HN 热帖《RSS Still Works》（近300点赞）是一个 RSS 工具合集网站。RSS 让你不靠算法推荐、直接订阅网站更新。",
+  "use": "你的信息台就是 RSS 驱动的；可以从这个工具箱里找能把没有 RSS 的网站（比如工会或地方媒体）转成订阅源的工具，第一步先列出三个你想加但还没有源的网站。",
+  "links": []
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "OpenBridge：给工业设备界面定的开放设计标准",
+  "what": "OpenBridge 是一套面向船舶和工业控制界面的开放设计标准，HN 上240点赞。它规定控制台界面的颜色、组件和夜间模式，让不同厂商的设备看起来、用起来一致。",
+  "use": "你学机电一体化，以后会碰到 HMI（人机界面）。用 AI 写一个小型控制面板原型时，可以让它按 OpenBridge 的组件规范来做，第一步先浏览它的组件库，挑一个按钮和报警样式。",
+  "links": []
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "思考",
+  "area": "视频制作",
+  "title": "中国网站在卖「用 AI 做色情内容」的教程",
+  "what": "Sixth Tone 报道，中国一些网站在售卖教人用 AI 生成色情内容的教程；同一天另一篇报道说当局收紧短剧规则、下架数千部视频（均只有标题）。",
+  "use": "做关于 AI 与平台治理的视频时，这是一个对照点：生成工具的门槛降低，监管跟着在内容平台上加码。注意涉及真人深度伪造在德国和中国都可能违法。",
+  "links": [
+   {
+    "source": "Sixth Tone",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUlTckxOTm9wSTJWSXBKejVsbVNmZ1pVaXB0elJvX1JrWmRGclgzcFFmVGVYcm1aaElrZlBLWjJfR2dHbXdfaTM1ek5icjV3Qzh3bG9aeHJBSk5aanFQNWxNR0tVejJOczdULTY5OEdGWW13bHpvaXlUVUJFUW9EeFJUZzNuU2JmRWdIbDBSc0F2N0gybFhsVFM1VUF5VFQyeEFZOVhn?oc=5"
+   }
+  ]
  }
 ]

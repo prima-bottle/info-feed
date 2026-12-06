@@ -1,55 +1,5 @@
 [
  {
-  "date": "2026-11-21",
-  "work": "《加泰罗尼亚地图集》（Atles català）",
-  "creator": "亚伯拉罕·克雷斯克斯（Abraham Cresques）工坊"
- },
- {
-  "date": "2026-11-21",
-  "work": "《混一疆理历代国都之图》（Kangnido）",
-  "creator": "朝鲜王朝的权近、李荟等"
- },
- {
-  "date": "2026-11-21",
-  "work": "《人体构造》（De humani corporis fabrica）插图",
-  "creator": "安德烈·维萨里（Andreas Vesalius），插图出自提香工坊的画师"
- },
- {
-  "date": "2026-11-21",
-  "work": "《星际信使》（Sidereus Nuncius）月面图",
-  "creator": "伽利略·伽利莱（Galileo Galilei）"
- },
- {
-  "date": "2026-11-21",
-  "work": "《倒置的美洲》（América Invertida）",
-  "creator": "华金·托雷斯-加西亚（Joaquín Torres-García）"
- },
- {
-  "date": "2026-11-21",
-  "work": "《从第九大道看世界》（View of the World from 9th Avenue）",
-  "creator": "索尔·斯坦伯格（Saul Steinberg）"
- },
- {
-  "date": "2026-11-21",
-  "work": "《十的次方》（Powers of Ten）",
-  "creator": "查尔斯与雷·伊姆斯（Charles and Ray Eames）"
- },
- {
-  "date": "2026-11-21",
-  "work": "《地图》（Mappa）系列刺绣",
-  "creator": "阿利吉耶罗·博埃蒂（Alighiero Boetti）与阿富汗刺绣女工"
- },
- {
-  "date": "2026-11-21",
-  "work": "《他们统治》（They Rule）",
-  "creator": "乔希·翁（Josh On）"
- },
- {
-  "date": "2026-11-21",
-  "work": "《AI 系统解剖》（Anatomy of an AI System）",
-  "creator": "凯特·克劳福德、弗拉丹·约勒（Kate Crawford & Vladan Joler）"
- },
- {
   "date": "2026-11-22",
   "work": "《波伊廷格地图》（Tabula Peutingeriana）",
   "creator": "佚名（中世纪抄本，底本为罗马帝国道路图）"
@@ -1498,5 +1448,55 @@
   "date": "2026-12-05",
   "work": "《睡莲》大装饰画（Les Nymphéas，橘园美术馆）",
   "creator": "克劳德·莫奈（Claude Monet）"
+ },
+ {
+  "date": "2026-12-06",
+  "work": "《基奇纳勋爵需要你》（Lord Kitchener Wants You）",
+  "creator": "阿尔弗雷德·利特（Alfred Leete）"
+ },
+ {
+  "date": "2026-12-06",
+  "work": "《用达达菜刀切开德国最后的魏玛啤酒肚文化时代》（Schnitt mit dem Küchenmesser）",
+  "creator": "汉娜·赫希（Hannah Höch）"
+ },
+ {
+  "date": "2026-12-06",
+  "work": "《援助西班牙》（Aidez l'Espagne）",
+  "creator": "胡安·米罗（Joan Miró）"
+ },
+ {
+  "date": "2026-12-06",
+  "work": "《放下你的鞭子》",
+  "creator": "徐悲鸿"
+ },
+ {
+  "date": "2026-12-06",
+  "work": "《英勇的游击队员》（Guerrillero Heroico）",
+  "creator": "阿尔贝托·科尔达（Alberto Korda）"
+ },
+ {
+  "date": "2026-12-06",
+  "work": "《首要之事优先》宣言（First Things First）",
+  "creator": "肯·加兰（Ken Garland）及21位联署设计师"
+ },
+ {
+  "date": "2026-12-06",
+  "work": "《新闻：请勿吞服》（Presse : ne pas avaler）",
+  "creator": "人民工坊（Atelier Populaire）"
+ },
+ {
+  "date": "2026-12-06",
+  "work": "《接吻不会杀人：贪婪和冷漠会》（Kissing Doesn't Kill: Greed and Indifference Do）",
+  "creator": "格兰·富瑞（Gran Fury）"
+ },
+ {
+  "date": "2026-12-06",
+  "work": "《昨天一个人被警察私刑处死》（A Man Was Lynched by Police Yesterday）",
+  "creator": "德雷德·斯科特（Dread Scott）"
+ },
+ {
+  "date": "2026-12-06",
+  "work": "《无畏女孩》（Fearless Girl）",
+  "creator": "克里斯汀·维斯巴尔（Kristen Visbal），道富环球投资委托"
  }
 ]
