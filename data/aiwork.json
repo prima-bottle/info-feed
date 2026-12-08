@@ -1633,5 +1633,28 @@
     "link": "https://www.lemonde.fr/pixels/article/2026/12/08/intelligence-artificielle-des-elus-californiens-proposent-des-lois-pour-freiner-l-auto-amelioration-de-la-technologie_6819256_4408996.html"
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "AI 会不会解开你的数字秘密？",
+  "what": "Al Jazeera 讨论最近几项 AI 辅助的发现，引出一个问题：今天加密存储的数据，未来是否会因为 AI 而变得不安全。",
+  "use": "组织外联时会存成员名单和联系方式；第一步，盘点这些资料放在哪里、用的什么加密，不再用的旧文件直接删掉。",
+  "links": []
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "技巧",
+  "area": "组织外联",
+  "title": "Zoom 自研视频编解码器里的零日漏洞",
+  "what": "一位研究者公开了在 Zoom 自研视频编解码器里找到远程代码执行漏洞的过程，在 HN 引起讨论。",
+  "use": "开线上交流会时，先确认 Zoom 客户端已更新到最新版；敏感讨论可以考虑改用 Jitsi 这类自托管工具。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://mrbruh.com/zoom/"
+   }
+  ]
  }
 ]
