@@ -1551,5 +1551,87 @@
     "link": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss"
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "本地部署",
+  "area": "视频制作",
+  "title": "Cohere Transcribe 2：开放权重的语音识别模型",
+  "what": "Cohere 发布 Transcribe 2 语音转文字模型，有完整版和「nano」小模型两个版本，都用 Apache 2.0 许可，可以商用、可以自己部署；在 Hacker News 上获得300多分。",
+  "use": "ACA 德语版和长视频的字幕可以多一个本地转写选项。第一步：找一段5分钟、带口音的德语采访，用 nano 版和你现在用的 Whisper 分别转写，对比错误。",
+  "links": []
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "案例",
+  "area": "组织外联",
+  "title": "让 Claude 帮忙做一个实时转写网页",
+  "what": "Simon Willison 在 Cohere 发布新模型的当天，就让 Claude 帮他做了一个网页应用，用 Transcribe 2 跑实时转写。这是「新模型一出来，就用 AI 写个小工具来试」的典型做法。",
+  "use": "开会、交流会时需要实时字幕或记录：可以照这个思路，让 AI 帮你写一个最简单的网页，先只做「录音→出文字」一件事。",
+  "links": []
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "LLM 命令行工具：支持推理模型和 OpenAI 接口",
+  "what": "Simon Willison 的 LLM 命令行工具更新，加入了推理模型支持、OpenAI 接口支持，并能和 Datasette 集成；他还发布了 datasette-llm 0.3a0，可以按用途设置默认模型和允许/禁止的模型。",
+  "use": "在终端里批量处理文本：比如把一批德语文章标题逐条交给模型翻译成中文，结果存进 SQLite 再用 Datasette 浏览。第一步：安装 LLM，跑一条单句翻译命令。",
+  "links": []
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "自己搭服务器要注意：两个 Linux 内核漏洞",
+  "what": "Hacker News 热议两个 Linux 内核漏洞：一个让普通用户可以劫持 TCP 端口，影响 4.11 以来的内核；另一个存在了21年，可以用特制的 IPv6 数据包绕过防火墙。",
+  "use": "如果你在家里的机器上跑本地模型服务或小网站，先运行 uname -r 看内核版本，再按发行版的安全公告更新；不对外开放的端口就别开。",
+  "links": []
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "技巧",
+  "area": "阅读研究",
+  "title": "年底读论文：Latent Space 的2026年百篇论文榜",
+  "what": "Latent Space 发布2026年 Top 100 论文榜单和 NeurIPS 现场报告，挑出四篇值得读的论文。",
+  "use": "不必全读：挑一两篇和本地部署或语音有关的，把论文交给 AI 先出一页「问题—方法—结论—局限」卡片，再决定要不要精读。",
+  "links": []
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "宝洁：自动化让供应链裁员两到三成",
+  "what": "据 WSWS 报道，宝洁计划在本世纪末前裁掉20%到30%的产品供应链员工，扩大「无人值守运营」，把生产班次自动化并接入越来越自动化的供应链。",
+  "use": "这是「AI 与自动化取代哪些岗位」的具体案例，可以和德国车企裁员放在一起，做一期关于自动化和工时的讨论；引用时注明出处是 WSWS。",
+  "links": [
+   {
+    "source": "WSWS",
+    "link": "https://www.wsws.org/en/articles/2026/12/08/ncpe-d08.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "思考",
+  "area": "视频制作",
+  "title": "演员指控摄影师用 AI 盗用她的脸",
+  "what": "哥伦比亚演员 Akima 指控摄影师 Mauricio Sierra 未经许可、出于商业目的，用她的脸生成 AI 人物，并指出其中还有种族刻板印象（Le Monde）。",
+  "use": "做视频和海报时如果用 AI 生成人物，不要拿真实的人（包括朋友、活动参与者）的照片当参考；需要用真人形象时先拿到书面同意。",
+  "links": []
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "加州要限制「AI 设计下一代 AI」的算力",
+  "what": "加州民主党参议员乔希·贝克尔提出法案，给用来设计自身后继模型的 AI 设算力上限，与拒绝监管的白宫正面冲突（Le Monde）。",
+  "use": "这是「AI 监管谁来管」的好材料：可以和欧盟 AI 法放在一起，做一期中德双语的对比小卡片。",
+  "links": [
+   {
+    "source": "Le Monde",
+    "link": "https://www.lemonde.fr/pixels/article/2026/12/08/intelligence-artificielle-des-elus-californiens-proposent-des-lois-pour-freiner-l-auto-amelioration-de-la-technologie_6819256_4408996.html"
+   }
+  ]
  }
 ]
