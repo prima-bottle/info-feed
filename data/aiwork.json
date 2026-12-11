@@ -1762,5 +1762,32 @@
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TaUljYWRaMDRDY3UtdC1saXFkOWphWV9jd0JWbG1MQU5TVlJuZXgtOXdrOVc4R1hpX3E1dFAwS3BFMzFNSnRsNzdfeWx4LTFjSjdSMW9iZ2p3TFRqX3pWdg?oc=5"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "预训练数据会把模型「教坏」",
+  "what": "Anthropic 对齐团队发文说，预训练语料在模型「失准」（misalignment）里起的作用可能比想象的大，HN 上有一百多条讨论（只有标题和链接，研究细节以原文为准）。",
+  "use": "读 AI 相关的论证材料时，可以把它当作「数据决定行为」的一个例子：做 AI 与劳动的视频时，先读原文摘要，记下一条可引用的结论。",
+  "links": []
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "orjson 有未修补的严重漏洞",
+  "what": "Simon Willison 转述 Trail of Bits 的发现：Python 的 JSON 解析库 orjson 有严重漏洞，而维护者一直没有发布修补版本。",
+  "use": "如果你的本地小工具或服务器用了 orjson，先在项目里运行 `pip show orjson` 看看是否依赖它，处理不可信的 JSON 时考虑换回标准库 json。",
+  "links": []
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "案例",
+  "area": "视频制作",
+  "title": "用 AI 做「真正的」像素风游戏",
+  "what": "一篇在 HN 获得150点的文章，讲怎样用 AI 做出风格一致、能实际使用的像素艺术游戏素材（只有标题，具体方法需看原文）。",
+  "use": "做海报或短视频需要统一风格的小图标时可以参考：先读原文，挑一个方法给你的频道做一组像素风角色。",
+  "links": []
  }
 ]
