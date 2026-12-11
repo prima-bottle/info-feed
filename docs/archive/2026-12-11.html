@@ -2454,7 +2454,7 @@ function render(plan){
    +(l.goal?'<p class="wnote" style="margin-top:0">目标：'+esc(l.goal)+'</p>':'')
    +(l.status?'<p class="wstat">'+esc(l.status)+'</p>':'')
    +(open.length?todo(open.map(i=>[l,i]),true):'')
-   +(l.note?'<p class="wnote">'+esc(l.note)+'</p>':'')
+   +(l.note?(l.note.includes('\n')?'<details class="wnote"><summary>'+esc(l.note.split('\n')[0])+'</summary><div style="white-space:pre-line;margin-top:4px">'+esc(l.note.split('\n').slice(1).join('\n'))+'</div></details>':'<p class="wnote">'+esc(l.note)+'</p>'):'')
    +((l.log||[]).length?'<details><summary>进展记录</summary><ul class="tl">'+l.log.slice().reverse().map(x=>'<li><b>'+md(x.date)+'</b>'+esc(x.text)+'</li>').join('')+'</ul></details>':'')
    +'</article>'});
  w+='<div class="end"><span class="dot">·</span>工作安排就这些</div>';
