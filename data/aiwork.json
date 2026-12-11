@@ -1656,5 +1656,111 @@
     "link": "https://mrbruh.com/zoom/"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "在 Datasette 里跑本地 Qwen：datasette-llama-server",
+  "what": "Simon Willison 新做的插件，用 llama.cpp 的 llama-server 作为子进程，加载 Hugging Face 上任意 GGUF 模型，再通过 Datasette Agent 对自己的数据提问、做小应用。llama-server 本身提供 OpenAI 兼容接口。",
+  "use": "编程部署：把你收集的新闻条目或读书笔记导进 SQLite，第一步先装 llama.cpp 跑一个小模型，确认本机显存够用，再试这个插件让它帮你查表。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "本地部署",
+  "area": "视频制作",
+  "title": "多语种语音识别和15种语言配音：两个新工具",
+  "what": "Hugging Face 博客介绍了 QVAC TranscribePsy2，号称更准的多语种语音识别，从手机到显卡都能跑；另一篇说 Phonon 语音合成现在支持15种语言。材料只有标题，具体性能需要自己测。",
+  "use": "视频制作：拿一段十分钟的德语采访，同时用你现在的 Whisper 流程和新模型转写，逐句对比错字率，再决定 ACA 德语版的字幕流程换不换。",
+  "links": [
+   {
+    "source": "Hugging Face 博客",
+    "link": "https://huggingface.co/blog/qvac/transcribepsy2"
+   },
+   {
+    "source": "Hugging Face 博客",
+    "link": "https://huggingface.co/blog/phonon-15-languages"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "和 Claude 「橡皮鸭式」对话，7美元救活六台路由器",
+  "what": "一位作者把六台变砖的 Google WiFi 路由器修好了，方法是遇到每一道障碍都和 Claude 来回讨论，把它当成会回话的「橡皮鸭」。在 HN 获近200点赞。",
+  "use": "编程部署：搭本地服务器卡住时，把报错、你试过的步骤和硬件型号一次说清楚，让 AI 先列出可能原因，你逐条验证，而不是让它直接给「答案」。",
+  "links": [
+   {
+    "source": "HN AI 讨论",
+    "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "让 AI 写的代码「看得见」",
+  "what": "HN 热帖《可视化代码很有帮助》：作者认为把代码结构画出来能帮助理解。材料只有标题，具体方法需看原文。",
+  "use": "编程部署：vibe coding 做阅读器或小工具时，请 AI 先用 Mermaid 画一张模块关系图，你看懂了再让它写代码，出错时也知道从哪查。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "技巧",
+  "area": "组织外联",
+  "title": "提示词注入就在你用的工具里",
+  "what": "一个获500多点赞的 HN 帖子称，GitLab 向所有实例推送了一段提示词注入。具体细节和 GitLab 的回应要看原文，但它提醒人们：接入 AI 的工具会读取的任何文字，都可能藏着指令。",
+  "use": "组织外联：如果你让 AI 助手读邮件、网页或共享文档，规定它不能自动发送或删除任何东西，所有动作都要你确认。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "数据中心：建筑工会的两难",
+  "what": "Jacobin 报道：数据中心在美国普遍不受欢迎，却给建筑工人带来大量工作，建筑业工会正在与当地社区寻找监管数据中心建设的折中方案。同日得州电网方叫停了18个数据中心项目。",
+  "use": "组织外联：在交流会上讨论 AI 与劳动时，可以用这个例子说明「工人利益」并不单一，准备一张对照卡：岗位、电价、用水、社区各方的立场。",
+  "links": [
+   {
+    "source": "Jacobin",
+    "link": "https://jacobin.com/2026/12/building-trade-unions-data-centers-ai"
+   },
+   {
+    "source": "Le Monde",
+    "link": "https://www.lemonde.fr/pixels/article/2026/12/11/ia-au-texas-le-gestionnaire-du-reseau-electrique-met-un-coup-de-frein-a-dix-huit-projets-de-centres-de-donnees_6820656_4408996.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "思考",
+  "area": "视频制作",
+  "title": "AI 翻唱走红，作曲家维权",
+  "what": "澎湃评论谷建芬维权事件：AI 翻唱老歌走红，不能以伤害作曲家为代价；BBC 同日报道，AI 公司要求澳大利亚修改版权法，艺术家强烈反对。",
+  "use": "视频制作：给视频配乐或用 AI 生成声音前，先查清授权；在视频说明里写明哪些部分用了 AI、用的是什么素材。",
+  "links": [
+   {
+    "source": "澎湃",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TaUljYWRaMDRDY3UtdC1saXFkOWphWV9jd0JWbG1MQU5TVlJuZXgtOXdrOVc4R1hpX3E1dFAwS3BFMzFNSnRsNzdfeWx4LTFjSjdSMW9iZ2p3TFRqX3pWdg?oc=5"
+   }
+  ]
  }
 ]
