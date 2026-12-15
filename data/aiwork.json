@@ -2064,5 +2064,107 @@
   "what": "Zeit Online 的作者们介绍各自常用的 AI 智能体，用途从记家庭账本到控制智能家居。",
   "use": "顺便当德语阅读材料：看看德国读者怎么描述智能体，可以给你的德语 Instagram 找说法。",
   "links": []
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "技巧",
+  "area": "视频制作",
+  "title": "AI 能直接操作电脑了：Skydive 和 Gemini Agent",
+  "what": "OpenAI 推出 Skydive，让 ChatGPT 实时看见并操作 Mac，可以打字或语音下指令，在它干活时随时纠正；谷歌同时推出 Gemini Agent。HN 上两个帖子都有上千或数百条讨论。",
+  "use": "先只让它做低风险的重复操作，比如把一个文件夹里的字幕文件按规则改名；不要让它碰登录了账户的浏览器和付款页面，第一次用时全程盯着。",
+  "links": [
+   {
+    "source": "OpenAI",
+    "link": "https://openai.com/index/meet-skydive"
+   },
+   {
+    "source": "HN AI 讨论",
+    "link": "https://gemini.google/overview/agent/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "300万个开放权重模型，拆开一个看看",
+  "what": "ngrok 博客梳理开放权重模型的数量，并拆解一个模型文件里到底有什么（权重、配置、分词器等）。",
+  "use": "下次在 LM Studio 下载模型前，先打开它的配置文件看看参数量和上下文长度，再对照你的显存决定下哪个量化版本。",
+  "links": [
+   {
+    "source": "HN AI 讨论",
+    "link": "https://ngrok.com/blog/open-weight-models"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "Grad：给小模型做后训练的开源工具",
+  "what": "Show HN 上的 Grad 是一套开源后训练工具。作者说他们用生产环境中匿名化的调用记录训练小型开放权重模型，在窄任务上胜过大型商业模型。",
+  "use": "如果你有一类重复任务（比如把德语新闻标题翻成固定格式的中文），可以先攒够自己的输入输出样例，这是将来微调小模型的前提。",
+  "links": [
+   {
+    "source": "Show HN",
+    "link": "https://github.com/gradiated/grad"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "被黑之后：认真对待本地环境安全",
+  "what": "一位开发者在 HN 上分享被入侵的经历，以及之后怎么加固自己的本地开发环境（HN 234 分）。",
+  "use": "给你的本地服务器做一次盘点：哪些端口对外开放、哪些密钥写在明文文件里，先把 API 密钥移出代码仓库。",
+  "links": [
+   {
+    "source": "HN AI 讨论",
+    "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "案例",
+  "area": "阅读研究",
+  "title": "圣母院「撒旦彩窗」：一张被 AI 无意篡改的照片",
+  "what": "France 24 报道，巴黎圣母院新彩窗的一张走红照片看似显示蛇从圣母口中出来，其实是照片被 AI 处理时无意改动的，俄方宣传又把它推成阴谋论。",
+  "use": "做视频用到网上图片时，先找原始来源和同一场景的其它照片对比；可以把这个案例做成一期「怎么识别 AI 改图」的短视频。",
+  "links": [
+   {
+    "source": "France 24",
+    "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261214-notre-dame-s-new-stained-glass-windows-fuel-satanic-conspiracy-theories"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "不会写代码的人一周接好机器人传感器",
+  "what": "OpenAI 的案例：日本 MIXI 用 Codex 测试手游和做内部工具，一名从没写过代码的员工大约一周就把机器人接上了传感器做试验；另一篇讲 CodeRabbit 的设计师用 Codex 把设计做到上线。",
+  "use": "你学的是机电一体化，可以拿一个树莓派或 Arduino 小项目试 vibe coding：先让 AI 写读取一个传感器的最小程序，跑通了再加功能。",
+  "links": [
+   {
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/mixi-codex"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "Jacobin：AI 不是再搞一轮职业培训就能解决的",
+  "what": "Jacobin 文章认为，几十年来民主党用职业培训代替充分就业和工会力量，如今又把同样的方案当作 AI 冲击的答案。",
+  "use": "做关于 AI 与工作的视频时，可以用这个论点对照德国「再培训」政策（比如车企转型中的 Weiterbildung），问一句：培训之后的岗位在哪？",
+  "links": [
+   {
+    "source": "Jacobin",
+    "link": "https://jacobin.com/2026/12/atari-democrats-neoliberalism-ai-retraining"
+   }
+  ]
  }
 ]
