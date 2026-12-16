@@ -2166,5 +2166,103 @@
     "link": "https://jacobin.com/2026/12/atari-democrats-neoliberalism-ai-retraining"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "技巧",
+  "area": "组织外联",
+  "title": "先搞懂数据安全，再折腾提示词",
+  "what": "少数派的文章主张：用任何 AI 工具之前，先弄清你的数据会存到哪里、会不会被拿去训练、谁能看到。具体做法是查看服务的数据设置，关掉不需要的「用于改进模型」选项，敏感材料分级处理。",
+  "use": "组织外联：联系人名单、会议记录这类敏感材料，先只放本地模型处理；今天花十分钟检查你常用 AI 工具的隐私和训练开关。",
+  "links": [
+   {
+    "source": "少数派",
+    "link": "https://sspai.com/post/118379"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "本地部署",
+  "area": "视频制作",
+  "title": "Diffusers.js：在浏览器里本地生成图片、视频和音乐",
+  "what": "Hugging Face 推出 Diffusers.js，可以在浏览器里直接运行生成模型，数据不出你的电脑。材料只有标题，能跑多大的模型、速度如何还需要自己看原文。",
+  "use": "视频制作：给海报做草图、给视频做背景音乐小样时，可以先在浏览器里试，不用上传素材；第一步是打开官方博客跑一下示例，看你的显卡能不能带动。",
+  "links": [
+   {
+    "source": "Hugging Face 博客",
+    "link": "https://huggingface.co/blog/diffusersjs"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "AMDA：不装 ROCm 在 AMD 显卡上跑 CUDA 程序？",
+  "what": "Show HN 上的新项目，声称用一个10 MB 的 Rust 程序就能在 AMD 显卡上运行 CUDA 二进制。还是个人项目，兼容性和稳定性都没有验证。",
+  "use": "编程部署：如果你手上是 AMD 显卡、一直卡在只支持 CUDA 的工具上，可以收藏这个项目，等社区测试结果再决定试不试，不要直接装到常用环境里。",
+  "links": [
+   {
+    "source": "Show HN",
+    "link": "https://github.com/cleett/amda"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "让 AI 先审「低风险」的改动，高风险留给人",
+  "what": "OpenAI 的案例：Meesho 用 AI 检查代码合并请求，只自动放行查出已知问题少、风险低的改动，高风险的标出来交给人审。关键是先定义「什么算低风险」。",
+  "use": "编程部署：你给信息台或小工具改代码时，可以让 AI 先按「只改文案/样式」和「改了逻辑」分类，后者再自己逐行看。",
+  "links": [
+   {
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "给 AI 智能体一个沙盒去跑代码",
+  "what": "Simon Willison 用 Fly.io 的 Sprites 2.0 做了一个插件，让 Datasette Agent 在隔离的沙盒里执行代码，而不是直接在你的机器或数据库上跑。",
+  "use": "编程部署：让 AI 帮你写数据处理脚本时，先在 Docker 容器或单独的虚拟机里运行，确认结果再放到正式数据上。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "人人都在 vibe coding，谁在用别人的工具？",
+  "what": "Hacker News 上的讨论：公司里大家都在演示自己用 AI 做的小工具，但几乎没人用同事做的。原因可能是工具只适合作者自己的流程，没人维护。",
+  "use": "组织外联：如果你给团体做工具，先找一个真实用户一起用一周，再决定要不要推广；写一页简单说明比加功能更重要。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://news.ycombinator.com/item?id=50908326"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "用 AI 的同时怎么不变笨",
+  "what": "Simon Willison 回答 Hacker News 上「怎么才能不变笨」的提问：核心是保持好奇，并引用了 LiveJournal 创始人布拉德·菲茨帕特里克的一条编程建议。",
+  "use": "阅读研究：读书时先自己写三行要点，再让 AI 补充或反驳，而不是一开始就让它总结。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+   }
+  ]
  }
 ]
