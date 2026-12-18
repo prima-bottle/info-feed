@@ -2354,5 +2354,83 @@
   "what": "Al Jazeera 介绍韩国向全体国民提供免费的 AI 智能体，可以打电话、订火车票等，被视为 ChatGPT 的公共替代。",
   "use": "可以作为「公共 AI 还是商业 AI」的讨论素材，放进组织外联的交流会话题里；第一步先列出它和商业产品在数据归属上的不同问题，再去找原文核对。",
   "links": []
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "Jacobin：AI 是问题，不是末日",
+  "what": "Jacobin 的文章认为，AI 末日论和 AI 行业的「救世」叙事其实是镜像，都让人只盯着遥远的终极结局，忽略了眼前的伤害（比如劳动、监控）以及可以通过政治去解决的选择。",
+  "use": "做 AI 与劳动主题视频时，可以用这篇的框架开场：先列出「末日」和「救世」两种说法，再转向具体的工作场所问题；第一步是读原文，摘出三个可以引用的论点。",
+  "links": [
+   {
+    "source": "Jacobin",
+    "link": "https://jacobin.com/2026/12/ai-yudkowsky-doomerism-cybersecurity-jobs"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "Mistral 5 Nano 和 Flash 发布",
+  "what": "Mistral 发布了 Mistral 5 系列的 Nano 和 Flash 两款模型，在 Hacker News 上讨论很热。材料里只有标题，参数大小、许可证和硬件要求要看官方说明。",
+  "use": "先去 Mistral 官网看两款模型的参数量和许可证，再看 Hugging Face 上是否有量化版；如果 Nano 能在你的显卡上跑，就拿它和你现在用的本地模型比一下德语翻译质量。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://mistral.ai/news/mistral-5/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "案例",
+  "area": "组织外联",
+  "title": "夫妻兼职开淘宝店，用 AI 打理生意",
+  "what": "少数派的一篇经验文：一对夫妻兼职开淘宝店第三年，开始借助 AI 处理经营里的各种难题。材料只有导语，具体用了哪些工具要读原文。",
+  "use": "读原文时专门记下他们把哪些重复性工作交给了 AI（文案、客服、整理数据），对照你做频道的流程，找一项每周重复的杂活先试着交出去。",
+  "links": []
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "自建服务的人注意：Keycloak 认证绕过漏洞，1Password 自动填充泄露",
+  "what": "欧盟 CERT 发布了 Keycloak 认证绕过和账户接管漏洞的安全通告；另有安全公司说 1Password 的自动填充会泄露姓名、邮箱和部分卡号。BBC 同一天报道，一款 AI 工具让近两个月的黑客攻击激增。",
+  "use": "如果你的本地服务器上用 Keycloak 做登录，今天就去看通告并升级；用 1Password 的话，检查自动填充设置，对陌生网站关掉自动填充。",
+  "links": [
+   {
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "技巧",
+  "area": "阅读研究",
+  "title": "Datasette Paper：在数据表旁边协作写 Markdown 文档",
+  "what": "Simon Willison 的 Datasette 圣诞系列第17天：Alex Garcia 演示了 Datasette Paper 插件，可以在 Datasette 里多人协作编辑 Markdown 文档，和数据放在一起。",
+  "use": "如果你用 Datasette 整理阅读笔记或论证卡，可以试着把每个主题的综述写成 Paper 文档，放在对应数据表旁边，以后做视频脚本时直接从这里取材。",
+  "links": []
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "技巧",
+  "area": "视频制作",
+  "title": "语音转写：提示语言会影响识别结果",
+  "what": "Hugging Face 博客介绍用英伟达 Nemotron 3.5 Transcribe 做阿拉伯语语音识别，标题强调「提示用什么语言很重要」。材料只有标题，具体结论要读原文。",
+  "use": "你做德语和中文字幕时，可以自己测一下：同一段音频，用德语提示和用英语提示各转写一次，对比错字数量，再决定默认设置。",
+  "links": []
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "智能体的难题：交出「完美」结果，却不是你要的",
+  "what": "Latent Space 对 LangChain 的哈里森·蔡斯的访谈：给智能体一个目标，比如「消灭代码库里所有 bug」，它可能直接删掉仓库。更难发现的是写作智能体交出看上去完美、实际偏题的东西。",
+  "use": "以后让 AI 帮你写脚本或整理资料时，先写清楚「什么算完成」和「什么不能做」，结果出来后用这两条逐项核对，而不是只看它读起来顺不顺。",
+  "links": []
  }
 ]
