@@ -2522,5 +2522,28 @@
   "what": "有团队发布 Relic-Y2K，训练数据截止到1999年12月31日，在 Hacker News 上引起讨论。它不知道之后发生的任何事。",
   "use": "做历史纪录片时，这类模型可以模拟「当时的人怎么看」，但它的说法只能当素材，不能当史料。",
   "links": []
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "技巧",
+  "area": "视频制作",
+  "title": "三天三款「实时双工」AI：能边听边说的语音模型来了",
+  "what": "Latent Space 12月18日的简报说，OpenAI、Google 和 Thinking Machines 三天内各发布了一款实时交互模型，可以像打电话一样同时听和说，标题还强调价格「低于最低工资」。",
+  "use": "做 ACA 德语版或采访准备时，可以先拿这类实时语音模型练德语口头问答；第一步是找一段你要讲的内容，让它扮演提问的观众。",
+  "links": []
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "AI 蠕虫：能感染家电、没有紧急停止开关",
+  "what": "FAZ 报道，达姆施塔特的信息学家测试了一种 AI 驱动的计算机蠕虫，它也可能感染家用电器，能力「令人害怕」。",
+  "use": "你在家里跑本地服务器和智能设备，第一步是盘点哪些设备连着网、哪些端口对外开放，把不需要联网的设备隔离到单独网段。",
+  "links": [
+   {
+    "source": "FAZ",
+    "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/ki-wurm-akvan-darmstaedter-forscher-testen-gefaehrliche-schadsoftware-accg-201788691.html"
+   }
+  ]
  }
 ]
