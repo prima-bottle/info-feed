@@ -2629,5 +2629,37 @@
     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "Google 开源工具：用代码图给编程智能体省词元",
+  "what": "Google Cloud 博客介绍一个开源工具，把代码库整理成「代码图」存进 Spanner，让编程智能体按需查询相关代码，而不是把整个仓库塞进上下文，从而减少词元消耗（具体效果见原文）。",
+  "use": "你 vibe coding 时如果智能体老是读一大堆无关文件：第一步先给项目写一份简短的目录和模块说明，让 AI 先看说明再决定读哪些文件，同样能省词元。",
+  "links": []
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "「法西斯主义总是和技术权力相伴」：Mühlhoff 谈大科技与国家",
+  "what": "FAZ 采访哲学家、数学家 Rainer Mühlhoff，讨论国家权力和科技公司的数据权力结合会带来什么，以及硅谷和 AfD 之间的联系。",
+  "use": "组织外联时，你用的工具会留下数据：第一步把交流会和群聊用到的平台列一张表，标出哪些数据存在哪家公司手里。",
+  "links": [
+   {
+    "source": "FAZ",
+    "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/rainer-muehlhoff-faschismus-ging-immer-mit-technischer-macht-einher-accg-201777535.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "思考",
+  "area": "视频制作",
+  "title": "车牌识别摄像头被滥用：加州警察用 Flock 跟踪前妻两年",
+  "what": "据《洛杉矶时报》，检方指控纽波特比奇一名警察利用 Flock 车牌识别摄像头网络跟踪前妻和女儿长达两年。Hacker News 上讨论这类 AI 监控基础设施的滥用风险。",
+  "use": "做关于监控的视频时，这是很好的具体案例；可以和 nd 报道的德国新情报法（车辆传感器数据）放在一起讲。",
+  "links": []
  }
 ]
