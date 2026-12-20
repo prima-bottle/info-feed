@@ -2545,5 +2545,89 @@
     "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/ki-wurm-akvan-darmstaedter-forscher-testen-gefaehrliche-schadsoftware-accg-201788691.html"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "案例",
+  "area": "视频制作",
+  "title": "datasette.io 怎么做视频转写页：MacWhisper 加 Claude Code",
+  "what": "Simon Willison 写了 datasette.io 和 Datasette 降临节日历的幕后：网站本身跑在 Datasette 上，视频的转写页面是先用 MacWhisper 转写，再让 Claude Code 帮忙整理生成的。",
+  "use": "你的视频可以照这个思路做「可搜索的文字稿页面」：第一步，把一期视频用 Whisper 转成带时间戳的字幕文件，再让 AI 按段落加小标题。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "Cegłowski：用过 AI 写代码的人和没用过的人，看法截然不同",
+  "what": "Simon Willison 引用 Maciej Cegłowski 的观察：真正用 AI 写过代码或处理过数据的参与者几乎都认定它是变革性技术，只在聊天里接触过的人文学科参与者则看法完全不同。",
+  "use": "和组织里的人讨论 AI 时，与其争论观点，不如先带他们动手做一件具体的小事，比如让 AI 整理一张会议签到表。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "「MIT + 不许 Claude」许可证：用许可证挡 AI 行得通吗",
+  "what": "GitHub 上出现一个在 MIT 许可之外附加「不许 Claude 使用」条款的许可证，在 Hacker News 拿到近1800分、400多条评论，开发者在争论开源许可能不能、该不该限制 AI。",
+  "use": "你发布自己写的小工具时，先想清楚希望别人（包括 AI 公司）怎么用你的代码，再选许可证；可以把 HN 讨论里的正反观点整理成一张论证卡。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://github.com/the-shop/mitnc"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "假面试入侵之后，1Password 公司内部弃用 Linux 设备",
+  "what": "据 The Register 报道，1Password 遭遇一次由假求职面试引发的入侵后，决定公司内部不再使用 Linux 设备；HN 上近300条评论在争论这个结论对不对。",
+  "use": "你在自己电脑和本地服务器上跑各种脚本，第一步：别人发来的「面试作业」「测试项目」一律在虚拟机或单独账户里打开，不要在存着密钥的主力环境里运行。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "模型「过度拒绝」：一位研究者被 Opus 5.5 挡在生物代码门外",
+  "what": "一位做人类血细胞计算分析的博士后在 HN 发帖说，Opus 5.5 拒绝处理任何「沾边生物学」的代码；同一天还有人做了个拒绝一切请求的讽刺聊天机器人 Claudnt。",
+  "use": "这提醒你别把工作流押在单一服务上：给常用任务准备一个本地模型或另一家服务作为备选，先列出你每周最依赖 AI 的三件事。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://news.ycombinator.com/item?id=50968353"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "「别按 Claude API 价格付费」：订阅和按量付费怎么选",
+  "what": "Hacker News 上一篇题为「别按 Claude API 价格付费」的文章拿到近600分、近300条评论，讨论重度用户该怎么在订阅和 API 按量计费之间选择（具体论点见原文）。",
+  "use": "你的信息台和小工具也在用 AI：第一步把过去一个月的实际用量记下来，再比较订阅、API 和本地模型哪种更划算。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+   }
+  ]
  }
 ]
