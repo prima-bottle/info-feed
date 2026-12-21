@@ -2661,5 +2661,86 @@
   "what": "据《洛杉矶时报》，检方指控纽波特比奇一名警察利用 Flock 车牌识别摄像头网络跟踪前妻和女儿长达两年。Hacker News 上讨论这类 AI 监控基础设施的滥用风险。",
   "use": "做关于监控的视频时，这是很好的具体案例；可以和 nd 报道的德国新情报法（车辆传感器数据）放在一起讲。",
   "links": []
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "把数据浏览器嵌进静态网页：datasette-lite Web Component",
+  "what": "Datasette Lite 用 Pyodide 和 WebAssembly 在浏览器里完整跑 Datasette，不需要服务器。Simon Willison 的降临节第20天介绍了一个新的 Web Component，过去在自己网站上自托管 Datasette Lite 既没文档又麻烦，现在可以用一个标签嵌进页面。",
+  "use": "你的信息台本身就在 GitHub Pages 上：第一步，把一份 CSV（比如你整理的劳资谈判时间表）放进仓库，在一个测试页里嵌入这个组件，看能否直接在网页上筛选、搜索。",
+  "links": []
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "技巧",
+  "area": "阅读研究",
+  "title": "画布式浏览器：顺着兴趣一路深挖时不迷路",
+  "what": "Show HN 上一位独立开发者做了 Canvas Browser：不开标签页，而是把网页像卡片一样摊在一张无限画布上，适合「掉进兔子洞」式的研究。",
+  "use": "做历史纪录片前期调研时，可以试一次：把一个主题的十几个来源摊在画布上，按时间或立场排开，比几十个标签页更容易看出脉络。",
+  "links": []
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "2026 年漏洞数量指数增长：自建服务要缩短打补丁周期",
+  "what": "HN 上一个统计项目说，2026年的黑客攻击和故障呈指数增长，CVE（公开漏洞编号）出现的速度达到过去的32倍。AI 让找漏洞和写攻击都更快了。",
+  "use": "你在跑本地服务器：第一步，给系统开启自动安全更新，把对外暴露的服务列成清单，不用的端口关掉；每周固定一次检查。",
+  "links": []
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "别把工作流锁死在一家：Anthropic 争议里的教训",
+  "what": "Anthropic 宣布扩大 Claude 的安全限制、禁止用它预训练新模型后，HN 上「再见，Anthropic」一帖拿到700多分，开发者的反弹据称打破了 GitHub 纪录。无论怎么评价这项政策，它说明云端服务的规则随时会变。",
+  "use": "检查你的工具链：哪些环节只能用某一家的 API？第一步，给翻译和摘要这两个最常用的任务各准备一个本地模型备选，跑一遍看质量差多少。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://verne.sh/goodbye-anthropic/"
+   },
+   {
+    "source": "Hacker News 热门",
+    "link": "https://twitter.com/hanoverr56/status/2134663585133412667"
+   },
+   {
+    "source": "Hacker News 热门",
+    "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "案例",
+  "area": "组织外联",
+  "title": "对话标题也会泄露：有人拿到了 Gemini 用户的对话标题流",
+  "what": "HN 热帖作者说他拿到了所有人 Gemini 对话标题的实时流（具体方法见原文）。对话标题由 AI 自动生成，往往一句话就概括了你在问什么。",
+  "use": "做组织工作时，涉及成员名单、行动计划的内容不要放进云端 AI；第一步，把敏感材料的处理改到本地模型上，或先手动去掉人名地名再上传。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "思考",
+  "area": "视频制作",
+  "title": "2026 年的 AI 预言，哪些成真了？",
+  "what": "France 24 的 Tech 24 年终节目盘点：天才机器、大规模失业、世界末日，AI 不缺先知，有人卖炒作、有人卖恐惧，节目逐一检查谁说对了。",
+  "use": "适合做你频道年终节目的参照：挑三条年初流行的 AI 预言，对照今年的实际（比如加州医护的 AI 罢工），讲清楚「技术怎么用，取决于谁说了算」。",
+  "links": [
+   {
+    "source": "France 24",
+    "link": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026"
+   },
+   {
+    "source": "WSWS",
+    "link": "https://www.wsws.org/en/articles/2026/12/21/wppj-d21.html"
+   }
+  ]
  }
 ]
