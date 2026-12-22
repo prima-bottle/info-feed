@@ -2760,5 +2760,86 @@
   "what": "密码学工程师 Filippo Valsorda 的 yubikey-agent 新版支持后量子 SSH 密钥，可以把 SSH 私钥放在 YubiKey 硬件里使用（具体用法见原文）。",
   "use": "如果你在家里架本地服务器、远程登录跑模型，可以考虑用硬件密钥代替存在电脑里的私钥。第一步：读原文的安装说明，确认你的 YubiKey 型号是否支持。",
   "links": []
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "技巧",
+  "area": "阅读研究",
+  "title": "Opus 5.6 / Sonnet 5.6 上手：便宜了，但要学会应对拒答",
+  "what": "新一代 Claude 价格与上一代相同，评测成本却大幅下降（Simon Willison、Artificial Analysis）。同时 HN 上有用户抱怨它拒绝某些数学研究，Latent Space 提到开发者对安全限制的不满。遇到拒答时，先说明你的用途和背景，再把任务拆小；仍不行就换模型交叉验证。",
+  "use": "阅读研究：把一章长书交给新模型做论证卡，同一任务和你常用的旧模型对比一次，看质量和速度差别。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+   },
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+   },
+   {
+    "source": "Hacker News 热门",
+    "link": "https://twitter.com/littmath/status/2135122318204526837"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "DFlash2 草稿模型：让 LFM3 在笔记本和手机上快最多4.5倍",
+  "what": "Hugging Face 博客介绍用 DFlash2「草稿模型」加速 LFM3：小模型先猜几个词元，大模型一次性核对，猜对的直接用，这就是推测解码（speculative decoding）。原文说在笔记本和手机上最多快4.5倍。",
+  "use": "编程部署：如果你本地跑模型嫌慢，第一步是查你用的工具（LM Studio、llama.cpp）是否支持 draft model 设置，给主模型配一个同系列的小模型试试。",
+  "links": []
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "从提示词到动作：用 Jetson Orin Nano 控制一只小机器鸭",
+  "what": "Hugging Face 博客演示让智能体在 Isaac Sim 仿真里控制机器人 Microduck，再部署到 Jetson Orin Nano 小板子上（细节见原文）。核心思路是先在仿真里试错，再上真机。",
+  "use": "编程部署：你学机电一体化，这正好连上你的专业。第一步：读原文看它用的接口，想想学徒车间里哪个小装置可以先在仿真里建模。",
+  "links": []
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "案例",
+  "area": "视频制作",
+  "title": "Mollick：「我睡觉时造出来的机器」",
+  "what": "沃顿教授 Ethan Mollick 的新文章，副标题说「在 Opus 5.6 的带领下，事情变化得很快」，讲他让 AI 在他不在场时自己搭东西的经历（具体内容见原文）。",
+  "use": "视频制作：可以试着让智能体在夜里把一期视频的素材清单、字幕初稿整理好，早上再人工检查。第一步：读原文，挑一个你愿意交出去的重复步骤。",
+  "links": []
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "2.5万名护士罢工：反对 AI 驱动的提速",
+  "what": "WSWS 报道，加州 Kaiser 护士罢工，诉求之一是反对借 AI 提速和缩减人手；一位新生儿重症护士说现在一人要照顾三个病人。这是 AI 进入劳动过程后，工会如何回应的现实案例。",
+  "use": "组织外联：可以把这个案例和德国职工委员会的共同决定权（Mitbestimmung）放在一起，做一次交流会的讨论材料。第一步：列出你车间里可能被 AI「提速」的环节。",
+  "links": [
+   {
+    "source": "WSWS",
+    "link": "https://www.wsws.org/en/articles/2026/12/22/piep-d22.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "该不该上传你的 AI 对话日志？",
+  "what": "HN 热帖呼吁把智能体运行日志上传，帮助开源大模型研究，引发两百多条讨论。另一边，端传媒转载《华尔街日报》说 AI 已经能读懂碎纸文件、推断密码。分享数据能帮开源，但日志里常有个人信息和密钥。",
+  "use": "编程部署：上传任何日志前，先用脚本搜一遍 API key、邮箱、真实姓名并删除。第一步：打开你最近一次的智能体日志，看看里面到底有什么。",
+  "links": []
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "技巧",
+  "area": "阅读研究",
+  "title": "Datasette Files：给你的资料库加上文件管理",
+  "what": "Simon Willison 的 datasette-files 插件给 Datasette 加上文件存储和管理，文件可以存在数据库表里、文件系统上，或用插件放进对象存储。",
+  "use": "阅读研究：如果你用 Datasette 整理杜伊斯堡钢铁史的资料，可以把 PDF 和图片直接挂在对应记录上。第一步：在本地装 Datasette，试着导入一张资料表。",
+  "links": []
  }
 ]
