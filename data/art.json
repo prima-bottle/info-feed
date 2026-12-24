@@ -1,56 +1,6 @@
 [
  {
   "date": "2026-12-07",
-  "work": "《呐喊》初版封面",
-  "creator": "鲁迅"
- },
- {
-  "date": "2026-12-07",
-  "work": "《咚咚嗒嗒》（Zang Tumb Tumb）",
-  "creator": "菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti）"
- },
- {
-  "date": "2026-12-07",
-  "work": "《保护孩子！》（Schützt das Kind!）",
-  "creator": "约瑟夫·米勒-布罗克曼（Josef Müller-Brockmann）"
- },
- {
-  "date": "2026-12-07",
-  "work": "「我们是人民」（Wir sind das Volk）莱比锡标语牌",
-  "creator": "莱比锡周一游行的参与者（集体）"
- },
- {
-  "date": "2026-12-07",
-  "work": "「我爱纽约」（I ♥ NY）标志",
-  "creator": "米尔顿·格拉泽（Milton Glaser）"
- },
- {
-  "date": "2026-12-07",
-  "work": "《放进噪音，放进放克》海报（Bring in 'da Noise, Bring in 'da Funk）",
-  "creator": "保拉·谢尔（Paula Scher），为纽约公共剧院"
- },
- {
-  "date": "2026-12-07",
-  "work": "《天书》（A Book from the Sky / 析世鉴）",
-  "creator": "徐冰"
- },
- {
-  "date": "2026-12-07",
-  "work": "《无题（当我被扔到锋利的白色背景前，我觉得自己最有色）》（Untitled (I Feel Most Colored When I Am Thrown Against a Sharp White Background)）",
-  "creator": "格伦·莱贡（Glenn Ligon）"
- },
- {
-  "date": "2026-12-07",
-  "work": "「九龙皇帝」街头书法",
-  "creator": "曾灶财"
- },
- {
-  "date": "2026-12-07",
-  "work": "反脱欧公投海报系列（EU referendum campaign）",
-  "creator": "沃尔夫冈·提尔曼斯（Wolfgang Tillmans）"
- },
- {
-  "date": "2026-12-07",
   "work": "《图画诗》中的《下雨了》（Calligrammes：Il pleut）",
   "creator": "纪尧姆·阿波利奈尔（Guillaume Apollinaire）"
  },
@@ -1498,5 +1448,55 @@
   "date": "2026-12-24",
   "work": "《4900种颜色》（4900 Farben / 4900 Colours）",
   "creator": "格哈德·里希特（Gerhard Richter）"
+ },
+ {
+  "date": "2026-12-24",
+  "work": "《哀悼基督》（Lamentation / Compianto sul Cristo morto）",
+  "creator": "乔托（Giotto di Bondone）"
+ },
+ {
+  "date": "2026-12-24",
+  "work": "《雪中猎人》（Jagers in de sneeuw）",
+  "creator": "老彼得·勃鲁盖尔（Pieter Bruegel the Elder）"
+ },
+ {
+  "date": "2026-12-24",
+  "work": "《烛火前的抹大拉》（La Madeleine à la veilleuse）",
+  "creator": "乔治·德·拉图尔（Georges de La Tour）"
+ },
+ {
+  "date": "2026-12-24",
+  "work": "《三王来朝》（Aanbidding der Koningen）",
+  "creator": "彼得·保罗·鲁本斯（Peter Paul Rubens）"
+ },
+ {
+  "date": "2026-12-24",
+  "work": "《墨葡萄图》",
+  "creator": "徐渭"
+ },
+ {
+  "date": "2026-12-24",
+  "work": "《道》（道）",
+  "creator": "东山魁夷（Higashiyama Kaii）"
+ },
+ {
+  "date": "2026-12-24",
+  "work": "美国农村电气化管理局海报（Rural Electrification Administration posters）",
+  "creator": "莱斯特·比尔（Lester Beall）"
+ },
+ {
+  "date": "2026-12-24",
+  "work": "《美国人民系列第20号：死》（American People Series #20: Die）",
+  "creator": "费丝·林戈尔德（Faith Ringgold）"
+ },
+ {
+  "date": "2026-12-24",
+  "work": "《Somnyama Ngonyama（向黑母狮致敬）》自拍系列",
+  "creator": "扎内莱·穆霍利（Zanele Muholi）"
+ },
+ {
+  "date": "2026-12-24",
+  "work": "《大山药之梦》（Big Yam Dreaming）",
+  "creator": "艾米莉·卡梅·肯瓦雷（Emily Kame Kngwarreye）"
  }
 ]
