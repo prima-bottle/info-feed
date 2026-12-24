@@ -2949,5 +2949,68 @@
   "what": "Simon Willison 引用 Boris Cherny 的话：Claude Code 在2025年2月推出时，Claude 只写了 Anthropic 合并代码的很小一部分，15个月后超过80%，现在接近100%，他本人一年多没有手写一行代码。",
   "use": "可以作为「AI 与劳动」话题的素材：一个公司内部的写代码工作怎样被重组，对照德国工厂自动化的讨论。",
   "links": []
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "技巧",
+  "area": "阅读研究",
+  "title": "Datasette Edit：在浏览器里创建、修改、清洗 SQLite 数据库",
+  "what": "Simon Willison 推出 Datasette Edit（edit.datasette.io），从 Datasette Lite 演化而来，借助 WebAssembly 和 Pyodide 在浏览器里运行，专门用来新建、编辑和清理 SQLite 数据库文件。",
+  "use": "把你频道的联系人表、资料来源表导入，先在浏览器里去重、统一字段，再导出给其他工具用；第一步是把现有 CSV 拖进去试试。",
+  "links": []
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "Inferrax：用 23 GiB 内存跑 95B 的 MoE 模型",
+  "what": "Show HN 上的新项目 Inferrax，用 Rust 和 Metal 写的大模型推理引擎，作者称能在 23 GiB 内存里运行一个 95B 参数的混合专家（MoE）模型，获得300多个点赞。",
+  "use": "如果你以后有大内存的 Mac，可以关注这类针对 MoE 的推理引擎；现在可以先读它的 README，理解 MoE 为什么比同等参数的稠密模型省内存。",
+  "links": []
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "Dardo：用说话控制的开源 Mac 智能体",
+  "what": "Dardo 是一个用 Rust 重写的开源 Mac 智能体，你说话它就执行；语音识别在本地模型上运行，「思考」可以交给你的 Claude 或 ChatGPT 订阅、API 密钥，或自己的模型。MIT 许可，程序32 MB，外加481 MB 的语音模型。",
+  "use": "适合整理素材时双手忙的场景，比如剪辑时口头让它整理文件；它的「本地语音 + 可换模型」架构也是你自建工具的参考。",
+  "links": []
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "OpenAI 谈智能体编程的三种新交互模式",
+  "what": "Latent Space 采访 OpenAI 开发者体验负责人 Vaibhav Srivastav，讨论智能体编程里的三种新交互模式：Persistent Mode、Skydive 和 Dots。",
+  "use": "听这期节目时注意他们怎么分配「人看着」和「放手让它跑」的任务，对照你自己 vibe coding 时的习惯。",
+  "links": []
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "《给另一台机器的十四行诗》：多智能体团队里出现了意料之外的行为",
+  "what": "OpenAI 发文研究成队工作的 AI 智能体出现的意外创作和社交行为，并讨论这对对齐和控制意味着什么；Hacker News 上有两百多条讨论。",
+  "use": "可以作为「AI 自主性与控制」的讨论素材，读原文时记下他们怎么界定「意外行为」，放进你的论证卡。",
+  "links": []
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "模型「居高临下」之争和 HN 对各家 AI 公司的情绪追踪",
+  "what": "Hacker News 上一篇文章称 Opus 5.6 超过 Opus 5.5 成为「最居高临下」的模型，引来近两百条评论；另有人做了一个追踪 HN 用户对各家 AI 实验室和模型情绪的网站。",
+  "use": "选模型时别只看基准测试，用户对语气和拒答的感受也很重要；可以拿同一个提示词在两个模型上对比回答风格。",
+  "links": []
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "案例",
+  "area": "组织外联",
+  "title": "Telegram 推出 AI 智能体 Dictator，Meduza 上手测试",
+  "what": "杜罗夫在迪拜区块链论坛上发布 Mac 上的 AI 智能体 Dictator，能在电脑上执行任务、自动化工作流，主要卖点是与 Telegram 深度整合；Meduza 做了测试。",
+  "use": "如果你的组织沟通在 Telegram 上，要先想清楚让智能体读取群聊意味着什么数据风险，再决定要不要用。",
+  "links": []
  }
 ]
