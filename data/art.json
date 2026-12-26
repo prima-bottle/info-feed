@@ -1,55 +1,5 @@
 [
  {
-  "date": "2026-12-08",
-  "work": "《凯尔姆斯科特版乔叟》（The Works of Geoffrey Chaucer, Kelmscott edition）",
-  "creator": "威廉·莫里斯（William Morris），插图爱德华·伯恩-琼斯（Edward Burne-Jones）"
- },
- {
-  "date": "2026-12-08",
-  "work": "Futura 字体",
-  "creator": "保罗·雷纳（Paul Renner）"
- },
- {
-  "date": "2026-12-08",
-  "work": "《新文字设计》（Die neue Typographie）",
-  "creator": "扬·奇肖尔德（Jan Tschichold）"
- },
- {
-  "date": "2026-12-08",
-  "work": "Helvetica 字体（原名 Neue Haas Grotesk）",
-  "creator": "马克斯·米丁格（Max Miedinger）与爱德华·霍夫曼（Eduard Hoffmann）"
- },
- {
-  "date": "2026-12-08",
-  "work": "《人民日报》报头",
-  "creator": "毛泽东题写"
- },
- {
-  "date": "2026-12-08",
-  "work": "ITC Avant Garde 字体",
-  "creator": "赫布·卢巴林（Herb Lubalin）与汤姆·卡纳斯（Tom Carnase）"
- },
- {
-  "date": "2026-12-08",
-  "work": "1972年慕尼黑奥运会视觉系统（Olympische Spiele München 1972）",
-  "creator": "奥托·艾彻（Otl Aicher）与团队"
- },
- {
-  "date": "2026-12-08",
-  "work": "《OOF》",
-  "creator": "埃德·拉沙（Ed Ruscha）"
- },
- {
-  "date": "2026-12-08",
-  "work": "「为气候罢课」手写标语牌（Skolstrejk för klimatet）",
-  "creator": "格蕾塔·通贝里（Greta Thunberg）"
- },
- {
-  "date": "2026-12-08",
-  "work": "「反抗灭绝」沙漏标志与字体（Extinction Rebellion symbol）",
-  "creator": "街头艺术家 ESP（标志），克莱夫·拉塞尔（Clive Russell，运动字体）"
- },
- {
   "date": "2026-12-11",
   "work": "DIN 1451 字体",
   "creator": "德国标准化学会（DIN）字体委员会"
@@ -1498,5 +1448,55 @@
   "date": "2026-12-25",
   "work": "《美丽的人们》系列（The Beautyful Ones）",
   "creator": "恩吉德卡·阿昆伊利·克罗斯比（Njideka Akunyili Crosby）"
+ },
+ {
+  "date": "2026-12-26",
+  "work": "《六柿图》",
+  "creator": "牧溪（法常）"
+ },
+ {
+  "date": "2026-12-26",
+  "work": "《大使》（The Ambassadors）",
+  "creator": "小汉斯·霍尔拜因（Hans Holbein the Younger）"
+ },
+ {
+  "date": "2026-12-26",
+  "work": "《舞蹈》（La Danse）",
+  "creator": "亨利·马蒂斯（Henri Matisse）"
+ },
+ {
+  "date": "2026-12-26",
+  "work": "《老吉他手》（The Old Guitarist）",
+  "creator": "巴勃罗·毕加索（Pablo Picasso）"
+ },
+ {
+  "date": "2026-12-26",
+  "work": "《卡特里娜》（La Calavera Catrina）",
+  "creator": "何塞·瓜达卢佩·波萨达（José Guadalupe Posada）"
+ },
+ {
+  "date": "2026-12-26",
+  "work": "《阿道夫，超人：吞的是金子，吐的是废铁》（Adolf, der Übermensch: Schluckt Gold und redet Blech）",
+  "creator": "约翰·哈特菲尔德（John Heartfield）"
+ },
+ {
+  "date": "2026-12-26",
+  "work": "《三代目大谷鬼次之江户兵卫》（三代目大谷鬼次の江戸兵衛）",
+  "creator": "东洲斋写乐（Tōshūsai Sharaku）"
+ },
+ {
+  "date": "2026-12-26",
+  "work": "《自明之理》（Truisms）",
+  "creator": "珍妮·霍尔泽（Jenny Holzer）"
+ },
+ {
+  "date": "2026-12-26",
+  "work": "《女孩与气球》（Girl with Balloon）",
+  "creator": "班克斯（Banksy）"
+ },
+ {
+  "date": "2026-12-26",
+  "work": "《皮克特冲锋》（Pickett's Charge）",
+  "creator": "马克·布拉德福德（Mark Bradford）"
  }
 ]

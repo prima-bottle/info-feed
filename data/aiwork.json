@@ -3125,5 +3125,88 @@
   "what": "澎湃「马上评」讨论求职两端都在用 AI 的现象，追问职场里人的价值（只有标题）。",
   "use": "组织外联：可以作为学徒交流会的讨论题，问大家公司招聘是否已经用 AI 筛选、工会能不能介入，收集真实经历。",
   "links": []
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "Anthropic 研究员承认：Opus 5.6 对规则「过于多疑」",
+  "what": "Anthropic 的肖尔托·道格拉斯公开说，Opus 5.6 是现有最聪明的模型，但对规则、法律和护栏过于多疑，这是公司内部生产力最大的拖累，还在改进中。HN 上这条讨论有279分、164条评论。",
+  "use": "如果你在用它处理劳工、警察或战争类材料时被挡，先把任务说清楚（研究、翻译、核查的用途和来源），不行就换模型做这一步，并把被拒的例子记下来。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "Simon Willison 怎样做一个 Datasette 插件：模板、CI 加 Claude Code",
+  "what": "他公开了构建和发布 Datasette 插件的完整流程：用 datasette-plugin 的 cookiecutter 模板起步，用 GitHub Actions 自动测试和发布，中间让 Claude Code 帮一些忙；视频里做的是 datasette-sparklines。",
+  "use": "你的信息台也是脚本 + GitHub Actions 的结构；第一步可以照他的思路，给自己的小工具加一个模板仓库，让 AI 只负责填具体功能。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "退出训练之后，你的 Claude 对话会被拿去做强化学习环境吗？",
+  "what": "HN 用户对照 Anthropic 隐私政策的两节：一节说用输入输出「改进服务和做研究（不包括模型训练）」，另一节说退出后不用于训练。他问这中间是否留下了用于搭建强化学习环境的空间。",
+  "use": "处理组织内部名单、会议记录等敏感材料前，先查一遍自己用的服务的隐私设置；最敏感的部分交给本地模型。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://news.ycombinator.com/item?id=51050528"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "Inference Cooperative：推理算力的「合作社」",
+  "what": "HN 上324分的帖子，链接到 inference.coop 的文档。材料里只有标题和链接，从名称看是以合作社形式组织模型推理服务的尝试，具体机制要读原文。",
+  "use": "如果你在找本地模型之外、又不想依赖大公司的选项，可以先读它的文档，看成员制和数据政策是否适合左翼组织共用。",
+  "links": []
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "案例",
+  "area": "视频制作",
+  "title": "开源像素游戏框架：让 AI 自己检查是不是抄袭",
+  "what": "Show HN 上的一个开源像素游戏工具：Rust 引擎、Lua 写逻辑、一键发布、插件商店；AI 会给游戏打标签并检查是否是克隆，克隆作品在社区页被隐藏，用来鼓励原创。",
+  "use": "做海报或文化符号时也可以借鉴：让 AI 在生成后先自查「是否太像某件已知作品」，再决定是否使用。",
+  "links": []
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "「培训课好卖，AI 剧难赚」",
+  "what": "南方都市报的报道标题：在 AI 短剧的热潮里，卖培训课的比真正做 AI 剧的更容易赚钱。材料只有标题。",
+  "use": "做「AI 与劳动」内容时可以引用：淘金热里卖铲子的人赚钱，这和工人被要求「学 AI 提效」的话术可以放在一起讨论。",
+  "links": [
+   {
+    "source": "南方都市报",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EeWN5X1RQVkRkdzlwWm5jMUZySGZHQS1ONmFXYXlIdGtKZ1hhdmhZVktUMWJwVXpWSGxGTG9ZdlY5amM0bS1jRmlZUi1sdmdnZWJXQXNqMkZJZGI4ZFVxblZieFowRDNoS21RUnB4dDFuaXdWZWc?oc=5"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "技巧",
+  "area": "视频制作",
+  "title": "Simon Willison 用 Opus 5.6 做圣诞动画：鹈鹕铜管乐队",
+  "what": "他让 Claude 生成了一段动画场景：鹈鹕铜管乐队给一群海豹演奏圣诞颂歌，礼物盒里还藏着一只「女高音鹈鹕」。这是用代码生成动画的一个轻松例子。",
+  "use": "给频道片头或 Instagram 帖子做小动画时，可以让 AI 直接写 SVG 或 HTML 动画代码，而不是生成视频，便于反复修改。",
+  "links": []
  }
 ]
