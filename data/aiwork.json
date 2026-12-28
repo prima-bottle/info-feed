@@ -3335,5 +3335,84 @@
   "what": "研究 AI 社会影响的澳大利亚学者在 El País 访谈中说，她担忧 AI 对「自我和社会世界的建构」的影响。",
   "use": "可作为阅读卡片素材：把她的担忧和你关注的劳动与组织议题对照，写一张论证卡。",
   "links": []
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "有了编程智能体，技术债更不该拖",
+  "what": "Simon Willison 说，自从重度使用编程智能体，他对技术债的容忍度大降：以前欠技术债是用开发时间换速度，现在让智能体顺手清理的成本很低，拖着反而会让它在乱代码里越写越错。",
+  "use": "信息台和你自己的小脚本里那些「先凑合」的地方，下次让 AI 改功能前，先花一轮让它只做整理（统一命名、删死代码、补测试），再提新需求。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "把项目从 GitHub 搬到自己的静态托管",
+  "what": "Alex Chan 利用 Git 的「哑协议」——只用普通静态文件就能通过 HTTP 提供只读仓库——把公开项目从 GitHub 迁到自己的静态网站上，别人仍然可以 git clone。",
+  "use": "如果哪天想让信息台或纪录片素材库不依赖 GitHub，可以先在本地服务器上试：git update-server-info 之后把仓库目录当静态文件发布，再用另一台电脑 clone 验证。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "本地部署",
+  "area": "视频制作",
+  "title": "让本地模型当「第二审稿人」",
+  "what": "把云端 AI 写的摘要或翻译，连同原文一起交给本地跑的一个中小模型，只让它做一件事：逐句标出「原文里找不到依据」的说法。本地模型不必比原模型强，因为核对比生成容易，而且材料不出你的电脑。",
+  "use": "做 ACA 德语版或杜伊斯堡长视频的字幕翻译时，在 LM Studio 里开一个 7B–14B 模型，把每段译文和原文贴进去，让它只输出可疑句子清单，你再人工看。",
+  "links": []
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "Armin Ronacher：智能体工程的终点与起点",
+  "what": "Flask 作者 Armin Ronacher 的年终长文盘点智能体编程现状和下一步该做什么。Simon Willison 推荐时说，他和作者一样担心：那些选择不进入这个新世界的人，往往正是经验最值得被听到的人。",
+  "use": "读的时候想想组织里那些不用 AI 的老同志：做交流会时，与其劝他们用，不如请他们来当核查和把关的人。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "蚂蚁集团也加入封堵 Anthropic 用其模型",
+  "what": "SCMP 报道，蚂蚁集团的 AI 团队加入了全球封堵 Anthropic 使用其模型的行列（只有标题，具体方式不详）。模型之间互相限制访问，说明 AI 工具链越来越受公司间博弈影响。",
+  "use": "给自己的工作流留后路：重要脚本里把模型调用写成可替换的一层，至少准备一个本地模型或另一家服务作备用。",
+  "links": [
+   {
+    "source": "SCMP 大湾区与经济",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "技巧",
+  "area": "组织外联",
+  "title": "1.44MB 以下的小软件目录",
+  "what": "Tinyapps.org 收录体积不超过一张软盘（1.44MB）的 Windows 和 Mac 小工具，在 HN 上热议。小工具启动快、依赖少，适合旧电脑和 U 盘随身带。",
+  "use": "给组织里电脑配置差的同伴整理一个「小工具包」：截图、文本处理、文件重命名各挑一个，放进共享 U 盘。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://tinyapps.org/"
+   }
+  ]
  }
 ]
