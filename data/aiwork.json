@@ -3543,5 +3543,23 @@
     "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "#DeClaude：开发者对 Anthropic 的情绪跌到新低",
+  "what": "Latent Space 的 AINews 说，12月28日 Gergely Orosz 卸载了 Claude 桌面版，Hacker News 前四条热帖里有三条是关于 Anthropic 的，而 Anthropic 估值据说已超过两万亿美元。这是此前桌面版「隐藏设备检查」风波的延续。",
+  "use": "如果你在用 Claude 桌面版做本地工作流，第一步把关键工作流在别的工具或本地模型上也走一遍，避免被一家供应商锁定。",
+  "links": []
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "技巧",
+  "area": "视频制作",
+  "title": "Stem Fission：新的音乐分轨模型",
+  "what": "Show HN 上一个团队发布了 Stem Fission，能把一首歌分成人声、鼓、贝斯和其他乐器，作者把它和 Meta 之前的 Demucs 相比。能否本地运行、授权条款如何，要看项目页。",
+  "use": "做纪录片或 ACA 德语版时，可以用它把采访录音或现场视频里的背景音乐和人声分开；第一步拿一段有音乐干扰的采访试分离，再和 Demucs 的结果对比。",
+  "links": []
  }
 ]
