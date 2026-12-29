@@ -632,5 +632,35 @@
     "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "no": 34,
+  "title": "AI 与劳动、组织：在社会运动里的用法和风险",
+  "concept": "AI 对组织工作来说像一台很能干但会乱说话、还可能把话传出去的复印机：它能帮你快速翻译传单、整理会议记录、起草海报文案，把少数志愿者的产出放大；但它不认识你的同事，不懂车间里的关系，也不对后果负责。另一方面，雇主也在用 AI 排班、监控和评估工人，所以 AI 既是组织者的工具，也是劳资斗争的对象。用好它的关键是：把 AI 用在「放大」上，把判断、关系和保密留给人。",
+  "how": [
+   "先分清任务：翻译、摘要、排版、起草这类可以交给 AI；谁可信、怎么谈、什么时候行动必须由人决定。",
+   "保护数据：成员名单、联系方式、工资单、内部讨论记录不要上传到在线 AI；敏感材料用本地模型处理，或者先删去姓名。",
+   "所有 AI 产出都要人工核对：数字、法律条款、劳资协议内容一定要对照原文，并标明来源。",
+   "在组织里约定一条简单的 AI 使用规则，写清什么能用、什么不能用、谁来审稿。",
+   "关注雇主侧的 AI：留意工厂里是否引入算法排班、绩效监控，德国的企业职工委员会（Betriebsrat）对引入这类技术系统有共同决定权，可以要求信息和谈判。"
+  ],
+  "for_you": "组织外联：把一份德语的职工委员会通知用 AI 译成中文、土耳其语等几种语言，但请懂这门语言的同事最后把关。编程与本地部署：在你的本地服务器上跑一个本地模型，专门处理含有个人信息的会议记录，不出你的电脑。",
+  "pitfalls": "最大的风险是把成员信息交给云端服务，以及把 AI 写的「看起来很专业」的法律或数据说法直接发出去；英国监管机构这周也警告，不要把账户登录交给 AI 智能体。",
+  "try": "拿一份公开的工会传单或 IG Metall 的新闻稿，让 AI 写一个中文摘要和一版简化德语版本，然后逐句对照原文，标出它漏掉或说错的地方。",
+  "links": [
+   {
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss"
+   },
+   {
+    "source": "澎湃",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1keVVkelpoZl95VExFNlkzZDlxdXlIYjh6cmlvUFRTS3RHWFExcTEzQ2tlVmlNTTVzUkpoekhZOVBWcHNTSEd2TWwybWN0WC1QbUI4cmpDSHJxWlAzbGxEVA?oc=5"
+   },
+   {
+    "source": "香港电台 RTHK",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1883233-20261229.htm"
+   }
+  ]
  }
 ]

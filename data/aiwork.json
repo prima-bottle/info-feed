@@ -3441,5 +3441,107 @@
   "what": "dynomight 的文章分析 RSS 阅读器难推广的原因，HN 上有不少讨论。对自己搭信息流的人来说，里面的痛点（订阅太多、积压、没有排序）正是用 AI 打分和摘要可以解决的地方。",
   "use": "对照自己这个信息台想一想：哪些来源长期没人点，可以让本地模型按兴趣先打分，只把高分条目推到前面。",
   "links": []
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "Claude 桌面版「隐藏设备检查」风波：怎么自查",
+  "what": "少数派早报说 Anthropic 被发现在 Claude 客户端内置了设备扫描模块，HN 上有人发布了检查这项设备检查是否在你电脑上运行过的开源工具，Claude 帮助中心随后发文说要移除一项「防欺诈测试」。目前多数信息只有标题，具体扫描内容和影响范围要看原文。",
+  "use": "编程部署：如果你在电脑上装了 Claude 桌面版，先读 GitHub 上那个检查工具的说明，确认它做什么再运行；顺手整理一份自己电脑上装了哪些 AI 客户端、各自有什么权限。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://github.com/LayoutXML/Umber-Finch-check"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "技巧",
+  "area": "视频制作",
+  "title": "2027年进入公有领域的作品：海报和视频的免费素材",
+  "what": "Public Domain Review 每年列出新进入公有领域的作品。1月1日起这些作品可以自由使用，是做海报、视频插图时最安全的素材来源。注意各国版权期限不同，德国一般是作者去世后70年。",
+  "use": "视频制作：打开这份清单，挑一两件和你的历史纪录片相关的图像或文字，存进素材库并记下来源和授权说明。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "案例",
+  "area": "视频制作",
+  "title": "2026年的 AI 媒体：AI 歌曲、微短剧和可探索的世界",
+  "what": "Latent Space 盘点今年 AI 娱乐的变化：AI 歌曲爆红，AI 微短剧登上收视榜，视频模型已经能实时生成可以在里面走动的场景。可以用来了解 AI 视频工具现在能做到什么。",
+  "use": "视频制作：读完后列出两三个可以用在你频道里的环节（比如片头动画、历史场景示意），先在一个短视频里试一次，再决定要不要放进长视频。",
+  "links": [
+   {
+    "source": "Latent Space",
+    "link": "https://latent.space/p/ai-media-2026/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "Ansible Galaxy 被入侵、Linux man 手册停更：自建服务器的供应链风险",
+  "what": "Ansible 官方角色仓库 Galaxy 被报道发生重大入侵；同一天 Linux man 手册页的维护者宣布因缺乏资金停止维护。两件事都提醒人们，自建服务器依赖的开源基础设施既脆弱又缺人维护。",
+  "use": "编程部署：如果你的本地服务器用 Ansible 或从网上拉配置脚本，先列出用到的外部角色和版本，固定版本号，更新前先看变更内容。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://lava.security/blog/ansible-galaxy-compromise"
+   },
+   {
+    "source": "Hacker News 热门",
+    "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "技巧",
+  "area": "组织外联",
+  "title": "英国监管机构：别把银行登录交给 AI 智能体",
+  "what": "英国金融行为监管局警告消费者，不要和 AI 智能体分享银行登录信息；如果 AI 智能体提供金融服务，科技公司也可能被追究。这对所有「替你上网办事」的智能体都适用。",
+  "use": "组织外联：给组织里用 AI 工具的同伴写一条简单规则：账户密码、银行和会员数据永远不交给 AI 智能体，需要登录的步骤自己做。",
+  "links": [
+   {
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "年底了，AI 还是没能解放办公室白领",
+  "what": "澎湃「自我田野」栏目的年终文章，标题直接点出：AI 工具普及一年后，白领的工作并没有变轻松。只有标题，具体论证需要看原文。",
+  "use": "阅读研究：可以和之前 taz「AI 抢工作，目前更多是在脑子里」放在一起读，做一张论证卡：AI 到底改变了谁的工作量、谁拿到了省下的时间。",
+  "links": [
+   {
+    "source": "澎湃",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1keVVkelpoZl95VExFNlkzZDlxdXlIYjh6cmlvUFRTS3RHWFExcTEzQ2tlVmlNTTVzUkpoekhZOVBWcHNTSEd2TWwybWN0WC1QbUI4cmpDSHJxWlAzbGxEVA?oc=5"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "一位 DeepSeek 工程师的思维",
+  "what": "一篇介绍 DeepSeek 工程师工作方式和想法的文章，在 HN 获得400多点、200多条评论。只有标题和热度，内容需看原文。",
+  "use": "阅读研究：读原文和 HN 评论，记下中美工程师对开源模型的不同看法，作为中国 AI 话题视频的背景资料。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+   }
+  ]
  }
 ]
