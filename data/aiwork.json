@@ -3561,5 +3561,117 @@
   "what": "Show HN 上一个团队发布了 Stem Fission，能把一首歌分成人声、鼓、贝斯和其他乐器，作者把它和 Meta 之前的 Demucs 相比。能否本地运行、授权条款如何，要看项目页。",
   "use": "做纪录片或 ACA 德语版时，可以用它把采访录音或现场视频里的背景音乐和人声分开；第一步拿一段有音乐干扰的采访试分离，再和 Demucs 的结果对比。",
   "links": []
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "40C3 演讲：从零做一个小语言模型",
+  "what": "混沌通信大会（40C3）上的演讲，讲怎样从零训练一个「小、古怪、难伺候」的语言模型。看完会对词元、训练数据和模型为什么会胡说有直观的理解。",
+  "use": "配合今天的入门课看，第一步是挑出演讲里关于词元化的部分，记下来做成一张德语笔记卡。",
+  "links": [
+   {
+    "source": "HN AI 讨论",
+    "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "Marlin-4B：2.6GB 的小模型挑战大模型",
+  "what": "GitHub 上开源的 Marlin-4B，作者称只有2.6GB，却胜过 Mistral 24B 和 Gemma 12B，速度每秒115个词元。目前只有项目说法和 HN 讨论，成绩还需独立验证。",
+  "use": "8GB 显卡能装下这种体积，第一步是用你常用的几个翻译和摘要任务和现有本地模型做对比，自己判断它是否真的更好。",
+  "links": [
+   {
+    "source": "HN AI 讨论",
+    "link": "https://github.com/simeronAI/marlin"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "本地部署",
+  "area": "视频制作",
+  "title": "Kanti TTS：254KB 的 CPU 语音合成",
+  "what": "开源的超小神经网络语音合成模型，最小版只有254KB，小版5.4MB，只用 CPU 就能跑，适合常用词的清晰发音。目前是预览版。",
+  "use": "给视频做临时配音或给小工具加语音提示，第一步是先在旧笔记本上跑一段英文旁白，听听是否够用。",
+  "links": [
+   {
+    "source": "Show HN",
+    "link": "https://kantiai.com/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "案例",
+  "area": "视频制作",
+  "title": "Simon Willison 的 25 天功能短视频",
+  "what": "Simon Willison 从12月1日到25日每天发一段短视频，介绍 Datasette 一年里新增的一项功能，共25段，其中22段他自己录。他写了复盘，讲这个系列怎么规划和制作。",
+  "use": "可以照这个思路给频道做「一天一个概念」的短视频系列，第一步是列出25个左翼概念或德语词，每个写一句脚本。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "口述一个物体，AI 建模并送去3D打印",
+  "what": "Simon Willison 用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口头描述一个简单物体，AI 建模后直接送到打印机。他称这是最像「贾维斯」的体验。",
+  "use": "机电专业可以试试用语音智能体操作 CAD 或切片软件，第一步是看清楚它在哪一步需要人确认。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/30/jarvis/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "用 Opus 5.6 把 Windows 3.1 移植到 WebAssembly",
+  "what": "一位开发者展示用 Opus 5.6 完成的 Windows 3.1 移植：不靠模拟器直接在浏览器里跑，应用、声音、打印和串口大多能用，但还很粗糙。",
+  "use": "说明 AI 能帮忙啃大型旧代码，第一步可以拿一个你手头的旧脚本，让 AI 先写出移植计划再动手。",
+  "links": [
+   {
+    "source": "Show HN",
+    "link": "https://john-leitch.github.io/win31.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "思考",
+  "area": "阅读研究",
+  "title": "Jacobin：AI 是资本主义支配的活教材",
+  "what": "Jacobin 文章认为，没有人投票决定 AI 是否重塑我们的生活，这正说明资本主义核心缺乏民主。",
+  "use": "适合做频道「AI 与劳动」系列的论点卡，第一步是把文章的主要论证整理成三条，配上德国本地的例子。",
+  "links": [
+   {
+    "source": "Jacobin",
+    "link": "https://jacobin.com/2026/12/capitalism-market-domination-workplace-ai"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "「对 Claude 的信任在流失」",
+  "what": "Daring Fireball 的短评说用户对 Claude 的信任在流失，HN 上有讨论；同时 Reddit 上有人追问「Glistening Summit」是否是 Claude 里的又一种指纹标记。两条都是用户的看法和疑问，没有官方回应。",
+  "use": "依赖单一 AI 服务的工作流有风险，第一步是检查你的关键流程能否换到本地模型或其他服务上继续跑。",
+  "links": [
+   {
+    "source": "HN AI 讨论",
+    "link": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding"
+   }
+  ]
  }
 ]
