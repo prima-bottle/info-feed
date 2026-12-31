@@ -3789,5 +3789,32 @@
     "link": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "阿里新出 Qwen Image 3.5 和 Qwen Audio 4，但不再开源",
+  "what": "Latent Space 12月30日的简报说，阿里发布了排名第三的图像模型 Qwen Image 3.5 和排名第一的语音合成模型 Qwen Audio 4，标题特别点明这两款「不再开放」。依赖开源权重做本地部署的人，可能拿不到这一代新模型。",
+  "use": "如果你的本地配音或作图流程用的是 Qwen 系列，第一步先把现在能下载的开源版本和它的许可证存一份备份，并且记下备选的开源模型。",
+  "links": []
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "论文：模型在开放写作里会偏好人类强烈反对的改法",
+  "what": "arXiv 新论文题为《当模型偏好人类强烈反对的东西：开放领域中的修改》，在 HN 上讨论热烈。从标题看，研究的是让模型修改文本时，它的偏好会和人类评判明显不一致。",
+  "use": "用 AI 改德语 Instagram 文案或视频脚本时，保留原稿，用对比视图逐处看它改了什么，不要整段直接接受。",
+  "links": []
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "技巧",
+  "area": "编程部署",
+  "title": "导出你在 Claude 上的数据",
+  "what": "HN 上有两篇热帖：一个叫「Request Your Claude Data」的网站教人申请自己的 Claude 数据，另一篇是针对 Claude 桌面版的隐私集体诉讼起诉书。按 GDPR 第15条，欧盟居民可以向任何服务商申请自己个人数据的副本。",
+  "use": "先用应用设置里的数据导出功能，把你常用项目和对话存一份本地备份，既是留档，也方便以后换工具或做个人知识库。",
+  "links": []
  }
 ]
