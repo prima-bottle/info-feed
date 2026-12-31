@@ -3705,5 +3705,89 @@
   "what": "澎湃评论关注用 AI 生成的「暖男」形象在网上接近中老年女性的现象（只有标题，具体手法不详）。",
   "use": "组织交流会时可以把这类 AI 诈骗当作话题，第一步先收集几个真实案例截图，做成一页防骗提示。",
   "links": []
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "技巧",
+  "area": "阅读研究",
+  "title": "一份用图解讲大模型如何工作的指南",
+  "what": "Hacker News 上近900分的热帖，用直观图示讲大模型怎么把文字切成词元、怎么一步步预测下一个词。适合作为给非技术朋友解释 AI 的材料。",
+  "use": "做 AI 科普视频或给组织里的朋友讲课时，先通读一遍，挑两三张图的思路改成自己的德语或中文图解。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://www.jonathanlhuang.com/llms/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "阿里推出 Qwen 系列新款模型",
+  "what": "少数派派早报提到阿里巴巴推出了 Qwen 系列新模型（具体尺寸和许可证条目里没写）。Qwen 一直是本地部署最常用的开源系列之一。",
+  "use": "去 Hugging Face 看新模型有没有适合8GB 显存的小尺寸量化版，在 LM Studio 里和你现在用的模型跑同一份德语翻译做对比。",
+  "links": [
+   {
+    "source": "少数派",
+    "link": "https://sspai.com/post/121983"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "案例",
+  "area": "组织外联",
+  "title": "医疗账单交给 AI 智能体，保险公司也用智能体反击",
+  "what": "Latent Space 访谈 Commure：风投 General Catalyst 买下一个5.15亿美元的医院系统做试验场，AI 智能体正在接管医疗账单流程，保险公司则用自己的智能体来对抗。",
+  "use": "这是「智能体对智能体」改变后台岗位的具体例子，可以作为 AI 与劳动选题里的案例，第一步是整理哪些岗位被替代、谁在受益。",
+  "links": [
+   {
+    "source": "Latent Space",
+    "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "思考",
+  "area": "视频制作",
+  "title": "把脸和声音借给 AI 虚拟人之后",
+  "what": "nd 报道演员布琳达·迪克西特把自己的面孔和声音授权给 AI 虚拟人「Nora」，虚拟人突然全球走红，她本人却面对「灵魂被抵押」的问题。",
+  "use": "做 AI 配音或声音克隆前，先想清楚授权范围和撤回条款；可以把这篇当作视频里讨论声音授权的引子。",
+  "links": [
+   {
+    "source": "nd",
+    "link": "https://www.nd-aktuell.de/artikel/1204901.kuenstliche-intelligenz-ki-nora-seele-versetzt.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "谷歌模型权重到底有没有被偷？",
+  "what": "Simon Willison 引用前 OpenAI 董事海伦·托纳的话：谷歌如果权重没被偷就该立刻讲清楚，否则这将是前沿 AI 公司权重被盗的首例。",
+  "use": "自建服务时提醒自己：模型文件、API 密钥和日志都是资产，第一步是检查本地服务器上哪些端口和目录对外暴露。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "案例",
+  "area": "阅读研究",
+  "title": "乌兰察布：中国的数据中心之都",
+  "what": "Le Monde 走访内蒙古乌兰察布，气候凉爽、电价低、离北京近，让它成为数据中心集中地，当地人说「现在只谈 AI」。",
+  "use": "做 AI 的物质成本（电力、土地、水）视频时，可以把乌兰察布和德国、美国的数据中心争议并排比较。",
+  "links": [
+   {
+    "source": "Le Monde",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html"
+   }
+  ]
  }
 ]
