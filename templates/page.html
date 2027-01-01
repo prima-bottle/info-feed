@@ -265,7 +265,8 @@ footer details{border:0}
   <article class="card art" data-key="{{ a.key }}" data-ts="{{ a.ts }}" data-art='{{ a.fav_json }}'>
     <button class="favbtn">☆ 收藏</button>
     <span class="label">作品 {{ loop.index }} / {{ m.art|length }}</span>
-    {% if a.image %}<img class="artimg" src="{{ a.image }}" alt="{{ a.work }}" loading="lazy">{% else %}<div class="artimg ph" data-t="{{ a.work_en or '' }}" data-wiki="{{ a.wiki or '' }}" data-q="{{ a.en or '' }}"></div>{% endif %}
+    <div class="artimg ph" data-imgs="{{ ((a.images or []) + ([a.image] if a.image else []))|join(' ') }}" data-t="{{ a.work_en or '' }}" data-wiki="{{ a.wiki or '' }}" data-q="{{ a.en or '' }}"></div>
+    {% if a.source %}<div style="font-size:13px;margin:-4px 0 6px"><a href="{{ a.source }}" target="_blank" rel="noopener" style="color:var(--muted)">出处：{{ a.source_name or '原始页面' }} ↗</a></div>{% endif %}
     <h2>{{ a.work }}</h2>
     <div class="by">{{ a.creator }}{% if a.year %} · {{ a.year }}{% endif %}</div>
     {% if a.brief %}<h4>它要解决什么问题</h4><p>{{ a.brief }}</p>{% endif %}
@@ -474,7 +475,8 @@ if(saved)unlock(saved,true);
  function list(){const box=document.getElementById('favList');const xs=Object.values(fav).sort((x,y)=>y.saved-x.saved);
   if(!xs.length){box.innerHTML='<div class="end">还没有收藏。在作品卡片右上角点 ☆ 收藏。</div>';return}
   box.innerHTML=xs.map(a=>'<article class="card art"><button class="favbtn on" data-id="'+esc(idOf(a))+'">★ 取消收藏</button>'
-   +(a.image?'<img class="artimg" src="'+esc(a.image)+'" loading="lazy">':'<div class="artimg ph" data-t="'+esc(a.work_en||'')+'" data-wiki="'+esc(a.wiki||'')+'" data-q="'+esc(a.en||'')+'"></div>')
+   +'<div class="artimg ph" data-imgs="'+esc((a.images||[]).concat(a.image?[a.image]:[]).join(' '))+'" data-t="'+esc(a.work_en||'')+'" data-wiki="'+esc(a.wiki||'')+'" data-q="'+esc(a.en||'')+'"></div>'
+   +(a.source?'<div style="font-size:13px;margin:-4px 0 6px"><a href="'+esc(a.source)+'" target="_blank" rel="noopener" style="color:var(--muted)">出处：'+esc(a.source_name||'原始页面')+' ↗</a></div>':'')
    +'<h2>'+esc(a.work)+'</h2><div class="by">'+esc(a.creator)+(a.year?' · '+esc(a.year):'')+'</div>'
    +(a.brief?'<h4>它要解决什么问题</h4><p>'+esc(a.brief)+'</p>':'')
    +((a.decisions||[]).length?'<h4>创作者的关键决定</h4><ol>'+a.decisions.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>':'')
@@ -533,10 +535,10 @@ document.querySelectorAll('.acts').forEach(box=>{
       window.open('https://github.com/'+REPO+'/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body),'_blank');
       acted[k]=Date.now();LS.set('acted',acted);btn.classList.add('done');btn.textContent=like?'♥ 已赞':'✓ 追踪中';
     })})});
-/* 艺术配图：手机浏览器直接查维基数据（作品条目的图片）和维基共享资源；跳过人物条目，避免拿到作者头像；不对可以点「换一张」 */
+/* 艺术配图：先用编辑时从博物馆/档案页找到的原图（images），再查维基数据（作品条目的图片）和维基共享资源；跳过人物条目，避免拿到作者头像；不对可以点「换一张」 */
 window.artImages=function(root){
-  let cache={};try{cache=JSON.parse(localStorage.getItem('artimg2')||'{}')}catch(e){}
-  const save=()=>{try{localStorage.setItem('artimg2',JSON.stringify(cache))}catch(e){}};
+  let cache={};try{cache=JSON.parse(localStorage.getItem('artimg3')||'{}')}catch(e){}
+  const save=()=>{try{localStorage.setItem('artimg3',JSON.stringify(cache))}catch(e){}};
   const WD='https://www.wikidata.org/w/api.php?format=json&origin=*&',C='https://commons.wikimedia.org/w/api.php?format=json&origin=*&',W='https://en.wikipedia.org/w/api.php?format=json&origin=*&';
   const get=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
   const fp=f=>'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(f)+'?width=900';
@@ -563,9 +565,9 @@ window.artImages=function(root){
     if(wiki)list=list.concat(await wikipage(wiki));
     return [...new Set(list)]}
   (root||document).querySelectorAll('.artimg.ph').forEach(async el=>{
-    const t=el.dataset.t||'',wiki=el.dataset.wiki||'',q=el.dataset.q||'',k=t+'|'+wiki+'|'+q;if(!t&&!wiki&&!q)return;
+    const t=el.dataset.t||'',wiki=el.dataset.wiki||'',q=el.dataset.q||'',own=(el.dataset.imgs||'').split(' ').filter(Boolean),k='3|'+own.join(' ')+'|'+t+'|'+wiki+'|'+q;if(!own.length&&!t&&!wiki&&!q)return;
     let c=cache[k];
-    if(!c){el.classList.add('loading');c={list:await find(t,wiki,q),i:0};cache[k]=c;save()}
+    if(!c){el.classList.add('loading');c={list:[...new Set(own.concat(await find(t,wiki,q)))],i:0};cache[k]=c;save()}
     el.classList.remove('loading');if(!c.list.length)return;
     const box=document.createElement('div');box.className='imgbox';
     const img=document.createElement('img');img.className='artimg';img.loading='lazy';img.alt='';
