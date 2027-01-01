@@ -1,55 +1,5 @@
 [
  {
-  "date": "2026-12-17",
-  "work": "《大使们》（The Ambassadors）",
-  "creator": "小汉斯·荷尔拜因（Hans Holbein the Younger）"
- },
- {
-  "date": "2026-12-17",
-  "work": "奥林匹克五环（Olympic rings）",
-  "creator": "皮埃尔·德·顾拜旦（Pierre de Coubertin）"
- },
- {
-  "date": "2026-12-17",
-  "work": "联合国徽章（Emblem of the United Nations）",
-  "creator": "奥利弗·林肯·伦德奎斯特（Oliver Lincoln Lundquist）领导的设计小组，唐纳尔·麦克劳克林（Donal McLaughlin）"
- },
- {
-  "date": "2026-12-17",
-  "work": "《有四张脸的靶子》（Target with Four Faces）",
-  "creator": "贾斯珀·约翰斯（Jasper Johns）"
- },
- {
-  "date": "2026-12-17",
-  "work": "《追溯 I》（Retroactive I）",
-  "creator": "罗伯特·劳森伯格（Robert Rauschenberg）"
- },
- {
-  "date": "2026-12-17",
-  "work": "《地图》（Mappa）系列",
-  "creator": "阿利吉耶罗·波蒂（Alighiero Boetti），由阿富汗绣工制作"
- },
- {
-  "date": "2026-12-17",
-  "work": "《查尔斯一世》（Charles the First）",
-  "creator": "让-米歇尔·巴斯奎特（Jean-Michel Basquiat）"
- },
- {
-  "date": "2026-12-17",
-  "work": "《Colors》杂志第4期「种族」专题中的《如果……》（What if...?）",
-  "creator": "蒂博尔·卡尔曼（Tibor Kalman）主编"
- },
- {
-  "date": "2026-12-17",
-  "work": "《拿破仑率军越过阿尔卑斯山》（Napoleon Leading the Army over the Alps）",
-  "creator": "凯欣德·威利（Kehinde Wiley）"
- },
- {
-  "date": "2026-12-17",
-  "work": "《爱在垃圾桶里》（Love Is in the Bin，原为《女孩与气球》）",
-  "creator": "班克斯（Banksy）"
- },
- {
   "date": "2026-12-18",
   "work": "《忧郁 I》（Melencolia I）",
   "creator": "阿尔布雷希特·丢勒（Albrecht Dürer）"
@@ -1498,5 +1448,55 @@
   "date": "2027-01-01",
   "work": "电影海报《无名女人》（Die Frau ohne Namen）",
   "creator": "扬·奇肖尔德（Jan Tschichold）"
+ },
+ {
+  "date": "2027-01-01",
+  "work": "《吉他与酒杯》（Guitare et verre）",
+  "creator": "巴勃罗·毕加索（Pablo Picasso）"
+ },
+ {
+  "date": "2027-01-01",
+  "work": "《〈基督的十四封信〉作者在家中》（Der Verfasser des Buches Vierzehn Briefe Christi in seinem Heim）",
+  "creator": "约翰内斯·巴德尔（Johannes Baader）"
+ },
+ {
+  "date": "2027-01-01",
+  "work": "电影海报《电影眼》（Кино-глаз）",
+  "creator": "亚历山大·罗德琴科（Alexander Rodchenko）"
+ },
+ {
+  "date": "2027-01-01",
+  "work": "《阿斯托格街29号》摄影蒙太奇初稿（Photomontage. Premier état du « 29 rue d'Astorg »）",
+  "creator": "朵拉·玛尔（Dora Maar）"
+ },
+ {
+  "date": "2027-01-01",
+  "work": "《无效的自白》插图（Aveux non avenus）",
+  "creator": "克劳德·卡恩与马塞尔·摩尔（Claude Cahun & Marcel Moore）"
+ },
+ {
+  "date": "2027-01-01",
+  "work": "诗集封面《带来茶和咖啡的船》（S lodí jež dováží čaj a kávu）",
+  "creator": "卡雷尔·泰格（Karel Teige）"
+ },
+ {
+  "date": "2027-01-01",
+  "work": "《你是真的吗》系列（Are You Rea）",
+  "creator": "罗伯特·海内肯（Robert Heinecken）"
+ },
+ {
+  "date": "2027-01-01",
+  "work": "《飘逝：一段内战的历史浪漫》（Gone: An Historical Romance of a Civil War as It Occurred b'tween the Dusky Thighs of One Young Negress and Her Heart）",
+  "creator": "卡拉·沃克（Kara Walker）"
+ },
+ {
+  "date": "2027-01-01",
+  "work": "《黑块》（Black Block）",
+  "creator": "埃尔·阿纳祖伊（El Anatsui）"
+ },
+ {
+  "date": "2027-01-01",
+  "work": "《大教堂》（Kathedrale），包豪斯宣言封面木刻",
+  "creator": "莱昂内尔·费宁格（Lyonel Feininger）"
  }
 ]
