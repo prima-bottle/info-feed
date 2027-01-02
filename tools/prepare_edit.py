@@ -21,7 +21,7 @@ from feed.editor import SCHEMA, UPDATE_SCHEMA, _art, _compact, _stances, _thread
 
 DATA = ROOT / "data"
 PROFILE = ("住在德国明斯特的中国人，机电一体化学徒（明年转去大众埃姆登），懂德语、粤语；关注劳工与工会、德国和欧洲的左翼运动、"
-           "中国政治与社会、香港、AI 和本地部署、艺术与视觉创作；在做左翼 YouTube 频道、德语 Instagram 和历史纪录片。")
+           "中国政治与社会、香港、AI 和本地部署、开源与创客制造（3D 打印、机械臂、无人机、单片机、家庭工坊、工业 AI）、艺术与视觉创作；在做左翼 YouTube 频道、德语 Instagram 和历史纪录片。")
 
 
 def load(p: Path, default):

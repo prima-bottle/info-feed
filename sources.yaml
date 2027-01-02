@@ -156,6 +156,24 @@ feeds:
   - {name: V2EX 分享创造, url: "https://www.v2ex.com/feed/create.xml", section: AI实操, max: 4, local_only: true, stance: "中文开发者展示自己做的工具"}
   - {name: 宝玉, url: "https://baoyu.io/feed.xml", section: AI实操, max: 3, max_age_h: 2160, stance: "中文 AI 实践者，翻译和提示词经验"}
   - {name: 科技爱好者周刊, url: "https://www.ruanyifeng.com/blog/atom.xml", section: AI实操, max: 2, max_age_h: 2160, stance: "阮一峰每周的工具和文章推荐"}
+  # 创客与制造（「AI 工作台」的创客制造类用）：开源社区、3D 打印、家庭工坊、机械臂、无人机、单片机、分布式制造、工业 AI
+  - {name: Hackaday, url: "https://hackaday.com/blog/feed/", section: AI实操, max: 5, max_age_h: 336, stance: "硬件黑客社区，DIY 项目最全"}
+  - {name: Adafruit 博客, url: "https://blog.adafruit.com/feed/", section: AI实操, max: 3, max_age_h: 336, stance: "开源硬件公司博客，单片机和 AI 小项目"}
+  - {name: CNX Software, url: "https://www.cnx-software.com/feed/", section: AI实操, max: 4, max_age_h: 336, stance: "嵌入式、开发板、边缘 AI 新品"}
+  - {name: Make, url: "https://makezine.com/feed/", section: AI实操, max: 3, max_age_h: 336, stance: "创客杂志，工坊和制作方法"}
+  - {name: Prusa 博客, url: "https://blog.prusa3d.com/feed/", section: AI实操, max: 2, max_age_h: 720, stance: "开源 3D 打印机厂商博客"}
+  - {name: The Robot Report, url: "https://www.therobotreport.com/feed/", section: AI实操, max: 3, max_age_h: 336, stance: "机器人和工业自动化行业新闻"}
+  - {name: IEEE Spectrum 机器人, url: "https://spectrum.ieee.org/feeds/topic/robotics.rss", section: AI实操, max: 3, max_age_h: 336, stance: "工程师学会的机器人报道"}
+  - {name: heise Make, url: "https://news.google.com/rss/search?q=site:heise.de/make+when:7d&hl=de&gl=DE&ceid=DE:de", section: AI实操, max: 3, stance: "德语创客杂志"}
+  - {name: HN 创客制造, url: "https://hnrss.org/newest?q=%223D+print%22+OR+ESP32+OR+%22robot+arm%22+OR+drone+OR+microcontroller+OR+CNC+OR+ComfyUI+OR+%22open+hardware%22&points=50", section: AI实操, max: 5, stance: "程序员社区里热门的硬件和制造帖子"}
+  - {name: 中文创客, url: "https://news.google.com/rss/search?q=%E5%BC%80%E6%BA%90%E7%A1%AC%E4%BB%B6+OR+3D%E6%89%93%E5%8D%B0+OR+%E6%9C%BA%E6%A2%B0%E8%87%82+OR+%E5%8D%95%E7%89%87%E6%9C%BA+when:3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", section: AI实操, max: 4, stance: "中文开源硬件、3D 打印、机械臂报道"}
+  - {name: 工业 KI, url: "https://news.google.com/rss/search?q=KI+(Fertigung+OR+Industrie+OR+Roboter)+when:2d&hl=de&gl=DE&ceid=DE:de", section: AI实操, max: 4, stance: "德国工业里的 AI 应用"}
+  - {name: r/3Dprinting, url: "https://www.reddit.com/r/3Dprinting/top/.rss?t=day", section: AI实操, max: 3, local_only: true, stance: "3D 打印玩家社区"}
+  - {name: r/diydrones, url: "https://www.reddit.com/r/diydrones/top/.rss?t=week", section: AI实操, max: 3, local_only: true, stance: "自制无人机社区"}
+  - {name: r/esp32, url: "https://www.reddit.com/r/esp32/top/.rss?t=week", section: AI实操, max: 3, local_only: true, stance: "ESP32 单片机项目"}
+  - {name: r/robotics, url: "https://www.reddit.com/r/robotics/top/.rss?t=day", section: AI实操, max: 3, local_only: true, stance: "机器人和机械臂社区"}
+  - {name: r/comfyui, url: "https://www.reddit.com/r/comfyui/top/.rss?t=day", section: AI实操, max: 3, local_only: true, stance: "ComfyUI 工作流，AI 动画和视频"}
+  - {name: r/StableDiffusion, url: "https://www.reddit.com/r/StableDiffusion/top/.rss?t=day", section: AI实操, max: 3, local_only: true, stance: "开源图像和视频生成社区"}
   # AI 与极客
   - {name: Simon Willison, url: "https://simonwillison.net/atom/everything/", section: AI, stance: "独立开发者博客"}
   - {name: Hacker News 热门, url: "https://hnrss.org/frontpage?points=150", section: AI, stance: "程序员社区热门"}

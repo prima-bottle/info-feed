@@ -120,6 +120,6 @@ def render(edition: dict, cfg: dict, history: dict, root: Path, archive: list[st
         video_groups=video_groups, shorts=shorts[:12], hooks=hooks,
         status=status, ok_count=sum(s["ok"] for s in status),
         fail_count=sum(not s["ok"] for s in status), archive=archive,
-        aw_groups=[(k, aw_groups[k]) for k in ["技巧", "案例", "本地部署", "思考"] if k in aw_groups] + [(k, v) for k, v in aw_groups.items() if k not in ("技巧", "案例", "本地部署", "思考")],
+        aw_groups=[(k, aw_groups[k]) for k in ["技巧", "案例", "本地部署", "创客制造", "思考"] if k in aw_groups] + [(k, v) for k, v in aw_groups.items() if k not in ("技巧", "案例", "本地部署", "创客制造", "思考")],
         course=course, course_total=course_total,
     )

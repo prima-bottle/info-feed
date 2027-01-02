@@ -295,7 +295,7 @@ footer details{border:0}
     {{ sources(m.experiment.item_ids or []) }}
   </article>
   {% endif %}
-  <div class="chips" id="awchips"><button class="chip on" data-k="">全部</button>{% for k in ["技巧","案例","本地部署","思考"] %}<button class="chip" data-k="{{ k }}">{{ k }}</button>{% endfor %}</div>
+  <div class="chips" id="awchips"><button class="chip on" data-k="">全部</button>{% for k in ["技巧","案例","本地部署","创客制造","思考"] %}<button class="chip" data-k="{{ k }}">{{ k }}</button>{% endfor %}</div>
   {% for w in m.aiwork %}
   <article class="card aw" data-k="{{ w.kind }}" data-key="{{ w.key }}" data-ts="{{ w.ts }}">
     <span class="label">{{ w.kind }}{% if w.area %} · {{ w.area }}{% endif %}</span>
