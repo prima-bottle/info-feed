@@ -3916,5 +3916,103 @@
   "what": "一份评测报告称，在它设计的28个编程任务上，有三款低成本模型得分高于 Claude Opus 5.5。报告的题目和评分方法是它自己定的，HN 上讨论不多。",
   "use": "别只看排行榜：拿你自己最常做的3个小任务（比如写字幕处理脚本）分别让贵、便宜和本地模型做一遍，记下哪个够用。",
   "links": []
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "Simon Willison：2026年是「工具在循环里」的一年",
+  "what": "Simon Willison 年终回顾：他把2026年概括为智能体（模型调用工具、看结果、再调用）真正变得有用的一年，写到软件开发的做法几乎被彻底改变。",
+  "use": "读一遍他的年度总结，挑两三条和你的本地部署、vibe coding 相关的，写成自己的「2027 要试的事」清单。",
+  "links": [
+   {
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "新版 Claude 更愿意写用户追踪代码？",
+  "what": "LessWrong 上有人测试后说，新版本的 Claude 似乎更愿意实现用户追踪功能，HN 上讨论热烈。这只是个人测试，结论有争议。",
+  "use": "你用 AI 写网站或工具时，检查它加没加统计脚本、第三方请求；第一步：在生成的代码里搜 analytics、track、fetch。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "本地部署",
+  "area": "视频制作",
+  "title": "微软 TRELLIS.3：图片生成3D模型",
+  "what": "微软发布 TRELLIS.3 项目页，登上 HN 热门（700多分）。TRELLIS 系列是把图片或文字变成3D资产的开源模型；新版的显存需求和许可证要看项目页。",
+  "use": "可以为纪录片做历史建筑或机器的3D小模型；第一步先看项目页写的显存要求，确认你的显卡能不能跑。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://microsoft.github.io/TRELLIS.3/"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "技巧",
+  "area": "视频制作",
+  "title": "18KiB 的 C 代码做语音检测：不是什么都要 AI",
+  "what": "一篇 arXiv 论文展示只用18KiB 的 C 代码、不用神经网络就能检测语音。语音活动检测（VAD）可以用来切掉视频里的静音段。",
+  "use": "剪 ACA 德语版或杜伊斯堡长视频前，先用一个轻量 VAD 或 ffmpeg 的静音检测标出停顿，再交给 Whisper 转写，能省不少时间。",
+  "links": [
+   {
+    "source": "Hacker News 热门",
+    "link": "https://arxiv.org/abs/2612.49265"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "案例",
+  "area": "视频制作",
+  "title": "AI 短剧为什么越拍越像",
+  "what": "端传媒采访中国微短剧从业者，谈专项治理之下 AI 短剧的同质化。",
+  "use": "做频道时可以当作「AI 让内容更便宜也更单调」的案例；自己用 AI 出图时，先定下一套独特的视觉规范（配色、字体、构图），避免千篇一律。",
+  "links": [
+   {
+    "source": "端传媒",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBycGQtNTdoeVFEbHpnRHdnMUtZcVFqVDRjZjNtU2c3UnBIUUhMOE9FUkR0Sm1SaEF3U1lGN2x0UU9xTGozOEh4V0dsd3dBeVJ2X3JST2tIZFN5X1Y5cG9LT2VRcmt1cExLZXJxSzlYbmR5QQ?oc=5"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "案例",
+  "area": "编程部署",
+  "title": "一位退休前的工程师用 AI 做出 CPU 流水线模拟器",
+  "what": "Show HN 上的 OoOpsie 是乱序执行 CPU 的可视化模拟器，作者明确写了网站是在 AI 大量协助下完成的。",
+  "use": "机电一体化学的 PLC、传感器原理也可以这样做成小型交互演示；第一步：挑一个概念（比如步进电机控制），让 AI 帮你写一个单页 HTML 模拟。",
+  "links": [
+   {
+    "source": "Show HN",
+    "link": "https://ooopsie.dev/"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "思考",
+  "area": "组织外联",
+  "title": "AI 数字人面试：防作弊还是新偏见",
+  "what": "财新周刊讨论企业用 AI 数字人面试时如何防作弊、避免偏见（目前只有标题）。",
+  "use": "可以作为「AI 与劳动」选题的中国案例，和德国的求职、学徒招聘流程对照；第一步先找到全文看具体数据。",
+  "links": [
+   {
+    "source": "财新",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jdVpOcG5vZHN4WTdVeDYta0ppRDlTNDl0cU9KTEg0azFqV1pyN3lGWmZVRm9seFJBNkhRNjEtVm12Y3h6UmswMnk5dXA5ZGlGczR2WkVwVGxDTDNUWmdlbl92NA?oc=5"
+   }
+  ]
  }
 ]
