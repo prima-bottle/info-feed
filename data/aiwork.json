@@ -4014,5 +4014,32 @@
     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jdVpOcG5vZHN4WTdVeDYta0ppRDlTNDl0cU9KTEg0azFqV1pyN3lGWmZVRm9seFJBNkhRNjEtVm12Y3h6UmswMnk5dXA5ZGlGczR2WkVwVGxDTDNUWmdlbl92NA?oc=5"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "思考",
+  "area": "编程部署",
+  "title": "Simon Willison：再也没有「小问题」了",
+  "what": "他以前开玩笑说，程序员说「trivial」意思是他会做，「non-trivial」是不会做；现在更强的模型让几乎一切都变得「trivial」，这个笑话不好笑了。短文讨论的是：能力门槛降下来之后，难的变成了什么。",
+  "use": "读者做 vibe coding 时可以换个问法：不再问「这能不能做」，而是问「做出来之后谁来用、谁来维护」；下次想做小工具前，先用一句话写清用户和维护方式。",
+  "links": []
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "本地部署",
+  "area": "编程部署",
+  "title": "DINO.mp4：把一个小视觉模型编译成 H.264 视频",
+  "what": "HN 上的一个 GitHub 项目，把小型视觉模型 DINO「编译」进一个 .mp4 文件里，借用视频解码硬件来做计算。材料里只有标题和链接，具体原理要看仓库说明。",
+  "use": "属于好玩的极客实验，适合当作了解「模型只是一堆数字、可以塞进各种容器」的案例；有兴趣就先读仓库 README，不必急着上手。",
+  "links": []
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "技巧",
+  "area": "视频制作",
+  "title": "Grok 的使用条款：对你的作品要「不可撤销」的使用权",
+  "what": "HN 热帖指出，Grok 的服务条款声称对用户内容拥有不可撤销的使用、复制和再分发权利（材料只有标题，条款细节以原文为准）。",
+  "use": "读者把纪录片脚本、采访录音或海报草稿交给任何 AI 服务之前，先花五分钟搜一下它条款里的「license」「irrevocable」「train」几个词，敏感材料优先用本地模型。",
+  "links": []
  }
 ]
